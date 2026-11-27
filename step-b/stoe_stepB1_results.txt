@@ -1,0 +1,5 @@
+total points: 480; valid (|E1-1|<=0.01): 4; norun: 0
+PASS points (age 13.1-14.5 AND chi2<=1768.97): 0
+max-age valid: mu=3.360 phi_i=2.243 age=13.317 chi2=2344.40
+min-chi2 valid: mu=3.360 phi_i=2.243 age=13.317 chi2=2344.40
+valid points inside chi2 band: 0; their age range: n/a

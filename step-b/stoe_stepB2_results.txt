@@ -1,0 +1,5 @@
+total: 480; categories: {'valid': 369, 'negative': 72, 'norun': 35, 'nonconverged': 4}
+PASS points: 0
+max-age valid: mu=1.000 phi_i=0.100 OL=0.9500 age=20.181 chi2=2235.09
+min-chi2 valid: mu=11.288 phi_i=1.991 OL=0.6612 age=12.709 chi2=1744.75
+valid in chi2 band: 17; age range: 12.332 .. 16.987

@@ -1,0 +1,40 @@
+{
+  "protocol": "ATHENA nine-direction Pantheon+SH0ES anisotropy",
+  "directions": {
+    "n": 9,
+    "method": "fibonacci_sphere",
+    "detail": "y_i=1-2*i/(n-1), phi_i=i*golden_angle; computed BEFORE data contact; frozen, no post-hoc adjustment"
+  },
+  "assignment": "nearest direction by max dot product (spherical Voronoi); each SN exactly once",
+  "data_vector": "MU_SH0ES",
+  "redshift": "zHD",
+  "model": "flat LCDM, Omega_m=0.3 fixed for all fits; mu_th=-5log10(H0)+K(z); GLS analytic fit",
+  "covariance": "full 1701x1701 stat+sys; exact submatrix per cell; never diagonalized",
+  "null": {
+    "method": "permute sky positions, keep (mu,C) fixed by SN index",
+    "n_realizations": 10000,
+    "seed": 20261007,
+    "statistic": "T=max_i |H0,i-H0,all|/sigma_i (max-T = FWER multiple-testing correction)"
+  },
+  "inputs": {
+    "dat": "Pantheon+SH0ES.dat",
+    "dat_sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "cov": "Pantheon+SH0ES_STAT+SYS.cov",
+    "cov_sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc"
+  },
+  "results": {
+    "H0_allsky": 73.49966134429255,
+    "sig_allsky": 0.12335155754361093,
+    "T_obs": 2.2885872793152036,
+    "p_empirical": 0.238,
+    "p_pseudocount": 0.23807619238076191,
+    "max_pairwise_dH0": 1.3947421441915964,
+    "max_pairwise_cells": [
+      1,
+      8
+    ],
+    "bonferroni_z_thresh_0.05": 2.7729212946086617
+  },
+  "failures_exclusions": [],
+  "numpy": "1.26.4"
+}
