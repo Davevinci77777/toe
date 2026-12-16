@@ -1,0 +1,1564 @@
+{
+ "classical_simulation_only": true,
+ "source": "~/workspace/hdqa/athena_hdqa/core/qudit.py",
+ "lanes": {
+  "lane1-geometry-gauge": {
+   "registers": {
+    "candidate": {
+     "dimension": 4,
+     "values": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    "m": {
+     "dimension": 9,
+     "values": [
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "n": {
+     "dimension": 9,
+     "values": [
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "log10W": {
+     "dimension": 5,
+     "values": [
+      -4,
+      -2,
+      0,
+      2,
+      4
+     ]
+    },
+    "mode": {
+     "dimension": 3,
+     "values": [
+      "fitted",
+      "equal",
+      "prior_ratios"
+     ]
+    }
+   },
+   "total_basis_tuples": 4860,
+   "seed": null,
+   "deterministic": true,
+   "code": "~/workspace/hdqa/athena_hdqa/core/qudit.py (Qudit, shift_operator, phase_operator)",
+   "integrity": {
+    "4": {
+     "shift_unitary": true,
+     "phase_unitary": true
+    },
+    "9": {
+     "shift_unitary": true,
+     "phase_unitary": true
+    },
+    "5": {
+     "shift_unitary": true,
+     "phase_unitary": true
+    },
+    "3": {
+     "shift_unitary": true,
+     "phase_unitary": true
+    }
+   },
+   "classical_baseline_match": true,
+   "gauge_bar_survivors": [
+    [
+     "A",
+     0,
+     0,
+     0,
+     "fitted",
+     "no chiral index"
+    ],
+    [
+     "B",
+     -4,
+     -4,
+     0,
+     "fitted",
+     "6D index -9"
+    ],
+    [
+     "B",
+     -4,
+     -3,
+     0,
+     "fitted",
+     "6D index -6"
+    ],
+    [
+     "B",
+     -4,
+     -2,
+     0,
+     "fitted",
+     "6D index -3"
+    ],
+    [
+     "B",
+     -4,
+     -1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -4,
+     0,
+     0,
+     "fitted",
+     "6D index 3"
+    ],
+    [
+     "B",
+     -4,
+     1,
+     0,
+     "fitted",
+     "6D index 6"
+    ],
+    [
+     "B",
+     -4,
+     2,
+     0,
+     "fitted",
+     "6D index 9"
+    ],
+    [
+     "B",
+     -4,
+     3,
+     0,
+     "fitted",
+     "6D index 12"
+    ],
+    [
+     "B",
+     -4,
+     4,
+     0,
+     "fitted",
+     "6D index 15"
+    ],
+    [
+     "B",
+     -3,
+     -4,
+     0,
+     "fitted",
+     "6D index -3"
+    ],
+    [
+     "B",
+     -3,
+     -3,
+     0,
+     "fitted",
+     "6D index -2"
+    ],
+    [
+     "B",
+     -3,
+     -2,
+     0,
+     "fitted",
+     "6D index -1"
+    ],
+    [
+     "B",
+     -3,
+     -1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -3,
+     0,
+     0,
+     "fitted",
+     "6D index 1"
+    ],
+    [
+     "B",
+     -3,
+     1,
+     0,
+     "fitted",
+     "6D index 2"
+    ],
+    [
+     "B",
+     -3,
+     2,
+     0,
+     "fitted",
+     "6D index 3"
+    ],
+    [
+     "B",
+     -3,
+     3,
+     0,
+     "fitted",
+     "6D index 4"
+    ],
+    [
+     "B",
+     -3,
+     4,
+     0,
+     "fitted",
+     "6D index 5"
+    ],
+    [
+     "B",
+     -2,
+     -4,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -2,
+     -3,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -2,
+     -2,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -2,
+     -1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -2,
+     0,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -2,
+     1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -2,
+     2,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -2,
+     3,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -2,
+     4,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -1,
+     -4,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -1,
+     -3,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -1,
+     -2,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -1,
+     -1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -1,
+     0,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -1,
+     1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -1,
+     2,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -1,
+     3,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     -1,
+     4,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     0,
+     -4,
+     0,
+     "fitted",
+     "6D index -3"
+    ],
+    [
+     "B",
+     0,
+     -3,
+     0,
+     "fitted",
+     "6D index -2"
+    ],
+    [
+     "B",
+     0,
+     -2,
+     0,
+     "fitted",
+     "6D index -1"
+    ],
+    [
+     "B",
+     0,
+     -1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     0,
+     0,
+     0,
+     "fitted",
+     "6D index 1"
+    ],
+    [
+     "B",
+     0,
+     1,
+     0,
+     "fitted",
+     "6D index 2"
+    ],
+    [
+     "B",
+     0,
+     2,
+     0,
+     "fitted",
+     "6D index 3"
+    ],
+    [
+     "B",
+     0,
+     3,
+     0,
+     "fitted",
+     "6D index 4"
+    ],
+    [
+     "B",
+     0,
+     4,
+     0,
+     "fitted",
+     "6D index 5"
+    ],
+    [
+     "B",
+     1,
+     -4,
+     0,
+     "fitted",
+     "6D index -9"
+    ],
+    [
+     "B",
+     1,
+     -3,
+     0,
+     "fitted",
+     "6D index -6"
+    ],
+    [
+     "B",
+     1,
+     -2,
+     0,
+     "fitted",
+     "6D index -3"
+    ],
+    [
+     "B",
+     1,
+     -1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     1,
+     0,
+     0,
+     "fitted",
+     "6D index 3"
+    ],
+    [
+     "B",
+     1,
+     1,
+     0,
+     "fitted",
+     "6D index 6"
+    ],
+    [
+     "B",
+     1,
+     2,
+     0,
+     "fitted",
+     "6D index 9"
+    ],
+    [
+     "B",
+     1,
+     3,
+     0,
+     "fitted",
+     "6D index 12"
+    ],
+    [
+     "B",
+     1,
+     4,
+     0,
+     "fitted",
+     "6D index 15"
+    ],
+    [
+     "B",
+     2,
+     -4,
+     0,
+     "fitted",
+     "6D index -18"
+    ],
+    [
+     "B",
+     2,
+     -3,
+     0,
+     "fitted",
+     "6D index -12"
+    ],
+    [
+     "B",
+     2,
+     -2,
+     0,
+     "fitted",
+     "6D index -6"
+    ],
+    [
+     "B",
+     2,
+     -1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     2,
+     0,
+     0,
+     "fitted",
+     "6D index 6"
+    ],
+    [
+     "B",
+     2,
+     1,
+     0,
+     "fitted",
+     "6D index 12"
+    ],
+    [
+     "B",
+     2,
+     2,
+     0,
+     "fitted",
+     "6D index 18"
+    ],
+    [
+     "B",
+     2,
+     3,
+     0,
+     "fitted",
+     "6D index 24"
+    ],
+    [
+     "B",
+     2,
+     4,
+     0,
+     "fitted",
+     "6D index 30"
+    ],
+    [
+     "B",
+     3,
+     -4,
+     0,
+     "fitted",
+     "6D index -30"
+    ],
+    [
+     "B",
+     3,
+     -3,
+     0,
+     "fitted",
+     "6D index -20"
+    ],
+    [
+     "B",
+     3,
+     -2,
+     0,
+     "fitted",
+     "6D index -10"
+    ],
+    [
+     "B",
+     3,
+     -1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     3,
+     0,
+     0,
+     "fitted",
+     "6D index 10"
+    ],
+    [
+     "B",
+     3,
+     1,
+     0,
+     "fitted",
+     "6D index 20"
+    ],
+    [
+     "B",
+     3,
+     2,
+     0,
+     "fitted",
+     "6D index 30"
+    ],
+    [
+     "B",
+     3,
+     3,
+     0,
+     "fitted",
+     "6D index 40"
+    ],
+    [
+     "B",
+     3,
+     4,
+     0,
+     "fitted",
+     "6D index 50"
+    ],
+    [
+     "B",
+     4,
+     -4,
+     0,
+     "fitted",
+     "6D index -45"
+    ],
+    [
+     "B",
+     4,
+     -3,
+     0,
+     "fitted",
+     "6D index -30"
+    ],
+    [
+     "B",
+     4,
+     -2,
+     0,
+     "fitted",
+     "6D index -15"
+    ],
+    [
+     "B",
+     4,
+     -1,
+     0,
+     "fitted",
+     "6D index 0"
+    ],
+    [
+     "B",
+     4,
+     0,
+     0,
+     "fitted",
+     "6D index 15"
+    ],
+    [
+     "B",
+     4,
+     1,
+     0,
+     "fitted",
+     "6D index 30"
+    ],
+    [
+     "B",
+     4,
+     2,
+     0,
+     "fitted",
+     "6D index 45"
+    ],
+    [
+     "B",
+     4,
+     3,
+     0,
+     "fitted",
+     "6D index 60"
+    ],
+    [
+     "B",
+     4,
+     4,
+     0,
+     "fitted",
+     "6D index 75"
+    ]
+   ],
+   "joint_gauge_plus_3gen_chiral_survivors": [],
+   "claim": "classical simulation / explicit multi-state encoding only; evaluation is classical per basis index; no quantum, speedup, or evidence-by-qudit claim"
+  },
+  "lane2-matter": {
+   "d": 13,
+   "count": 3,
+   "seed": 0,
+   "encoding": "flux -6..6 per T2 factor",
+   "state_dim": 2197,
+   "classical_baseline": 12,
+   "qudit_result": 12,
+   "equal": true,
+   "note": "classical multi-state encoding (numpy state vector); no quantum hardware, no speedup claim",
+   "weyl_residual_d13": 7.130536482749599e-16
+  },
+  "lane3-stability": {
+   "kind": "classical encoding/integrity only; diagonal phases change no probabilities; no advantage, baseline = direct eigenvalues",
+   "registers": {
+    "S1": {
+     "dimension": 8,
+     "eigenvalues": [
+      0.0,
+      1.0,
+      4.0,
+      9.0,
+      16.0,
+      25.0,
+      36.0,
+      49.0
+     ],
+     "unitary": true,
+     "weyl_residual": 7.406111315403549e-16,
+     "probabilities_after": [
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125
+     ],
+     "baseline_match": true
+    },
+    "S2": {
+     "dimension": 8,
+     "eigenvalues": [
+      0.0,
+      2.0,
+      6.0,
+      12.0,
+      20.0,
+      30.0,
+      42.0,
+      56.0
+     ],
+     "unitary": true,
+     "weyl_residual": 7.406111315403549e-16,
+     "probabilities_after": [
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125
+     ],
+     "baseline_match": true
+    },
+    "CP2": {
+     "dimension": 8,
+     "eigenvalues": [
+      0.0,
+      12.0,
+      32.0,
+      60.0,
+      96.0,
+      140.0,
+      192.0,
+      252.0
+     ],
+     "unitary": true,
+     "weyl_residual": 7.406111315403549e-16,
+     "probabilities_after": [
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125
+     ],
+     "baseline_match": true
+    },
+    "T2": {
+     "dimension": 8,
+     "eigenvalues": [
+      0.0,
+      1.0,
+      2.0,
+      4.0,
+      5.0,
+      8.0,
+      9.0,
+      10.0
+     ],
+     "unitary": true,
+     "weyl_residual": 7.406111315403549e-16,
+     "probabilities_after": [
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125,
+      0.125
+     ],
+     "baseline_match": true
+    }
+   }
+  },
+  "lane4-galactic": {
+   "dimension": 8,
+   "basis_models": [
+    "null",
+    "yukawa",
+    "orig",
+    "sq",
+    "orig_universal_rs",
+    "mond_fixed",
+    "exp_universal_V",
+    "burk"
+   ],
+   "parameters_per_basis": {
+    "null": {
+     "k_per_galaxy": 1,
+     "global": 0,
+     "AIC": 352775.7608936946,
+     "median_chi2_dof": 58.415869062077405
+    },
+    "yukawa": {
+     "k_per_galaxy": 3,
+     "global": 0,
+     "AIC": 73010.43214704136,
+     "median_chi2_dof": 10.361079028537048
+    },
+    "orig": {
+     "k_per_galaxy": 3,
+     "global": 0,
+     "AIC": 7306.53030792239,
+     "median_chi2_dof": 2.1570447737656915
+    },
+    "sq": {
+     "k_per_galaxy": 3,
+     "global": 0,
+     "AIC": 6430.391954366511,
+     "median_chi2_dof": 1.4535633173769655
+    },
+    "orig_universal_rs": {
+     "k_per_galaxy": 2,
+     "global": 1,
+     "AIC": 12664.284679688722,
+     "median_chi2_dof": 3.168226205093677
+    },
+    "mond_fixed": {
+     "k_per_galaxy": 1,
+     "global": 0,
+     "AIC": 113466.76160691076,
+     "median_chi2_dof": 8.656506821030089
+    },
+    "exp_universal_V": {
+     "k_per_galaxy": 1,
+     "global": 1,
+     "AIC": 93064.48525711588,
+     "median_chi2_dof": 15.087842364791104
+    },
+    "burk": {
+     "k_per_galaxy": 3,
+     "global": 0,
+     "AIC": 49705.112530738865,
+     "median_chi2_dof": 2.8811700112173724
+    }
+   },
+   "delta_AIC": [
+    346345.36893932807,
+    66580.04019267485,
+    876.1383535558798,
+    0.0,
+    6233.892725322212,
+    107036.36965254425,
+    86634.09330274937,
+    43274.720576372354
+   ],
+   "akaike_weights": [
+    0.0,
+    0.0,
+    5.610141735008326e-191,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "state_amplitudes_real": [
+    0.0,
+    0.0,
+    7.4900879400767565e-96,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "probabilities": [
+    0.0,
+    0.0,
+    5.610141735008327e-191,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "uniform_baseline_probabilities": [
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997
+   ],
+   "integrity": {
+    "8": {
+     "X_unitary": true,
+     "Z_unitary": true,
+     "weyl_residual": 7.406111315403549e-16
+    }
+   },
+   "note": "Classical evidence-weight bookkeeping in a qudit register. No quantum advantage or quantum-physics claim; weights collapse if AIC gaps are large, which is itself the result."
+  },
+  "lane5-cosmology": {
+   "dimension": 43,
+   "encoding": "amplitudes sqrt(w), w propto exp(-(chi2_B3-min)/2); classical encoding only",
+   "survivors": [
+    {
+     "mu": 11.288378916846888,
+     "phi_i": 1.8923913043478262,
+     "OL": 0.7287790923269999,
+     "chi2_csv": 1767.9118528207764,
+     "weight": 0.0004355303354645591
+    },
+    {
+     "mu": 11.288378916846888,
+     "phi_i": 1.8978695652173914,
+     "OL": 0.7273118414509011,
+     "chi2_csv": 1765.9521871209145,
+     "weight": 0.0011602575675364478
+    },
+    {
+     "mu": 11.288378916846888,
+     "phi_i": 1.9033478260869565,
+     "OL": 0.7256356340590827,
+     "chi2_csv": 1764.1246298020706,
+     "weight": 0.00289336643576837
+    },
+    {
+     "mu": 11.288378916846888,
+     "phi_i": 1.9088260869565217,
+     "OL": 0.7237320863827025,
+     "chi2_csv": 1762.414585834369,
+     "weight": 0.006803537276985084
+    },
+    {
+     "mu": 11.288378916846888,
+     "phi_i": 1.914304347826087,
+     "OL": 0.7215849427859528,
+     "chi2_csv": 1760.7971106879413,
+     "weight": 0.015274430755340474
+    },
+    {
+     "mu": 11.288378916846888,
+     "phi_i": 1.9197826086956522,
+     "OL": 0.7191801563710506,
+     "chi2_csv": 1759.2993505215272,
+     "weight": 0.03229977683734232
+    },
+    {
+     "mu": 11.288378916846888,
+     "phi_i": 1.9252608695652174,
+     "OL": 0.7165058583027658,
+     "chi2_csv": 1757.848864526488,
+     "weight": 0.06670656131770575
+    },
+    {
+     "mu": 11.288378916846888,
+     "phi_i": 1.9307391304347827,
+     "OL": 0.7135523177557237,
+     "chi2_csv": 1756.480581222102,
+     "weight": 0.13221706064341274
+    },
+    {
+     "mu": 11.288378916846888,
+     "phi_i": 1.936217391304348,
+     "OL": 0.7103118201037493,
+     "chi2_csv": 1755.1665828246623,
+     "weight": 0.2550460633865916
+    },
+    {
+     "mu": 15.283067326587688,
+     "phi_i": 1.9197826086956522,
+     "OL": 0.6803402044462308,
+     "chi2_csv": 1768.0868643643335,
+     "weight": 0.00039903880935878984
+    },
+    {
+     "mu": 15.283067326587688,
+     "phi_i": 1.9252608695652174,
+     "OL": 0.6793464107582353,
+     "chi2_csv": 1765.392848755233,
+     "weight": 0.0015346636005587788
+    },
+    {
+     "mu": 15.283067326587688,
+     "phi_i": 1.9307391304347827,
+     "OL": 0.6784990967219884,
+     "chi2_csv": 1762.9044136414304,
+     "weight": 0.005325617999962877
+    },
+    {
+     "mu": 15.283067326587688,
+     "phi_i": 1.936217391304348,
+     "OL": 0.6777492809200345,
+     "chi2_csv": 1760.6472931066528,
+     "weight": 0.016462565216519686
+    },
+    {
+     "mu": 20.69138081114789,
+     "phi_i": 1.8704782608695651,
+     "OL": 0.7345635597137302,
+     "chi2_csv": 1767.6747478833422,
+     "weight": 0.0004903487728420412
+    },
+    {
+     "mu": 20.69138081114789,
+     "phi_i": 1.8759565217391305,
+     "OL": 0.732983806609151,
+     "chi2_csv": 1765.7178132692352,
+     "weight": 0.001304511899306059
+    },
+    {
+     "mu": 20.69138081114789,
+     "phi_i": 1.8814347826086957,
+     "OL": 0.731052257118133,
+     "chi2_csv": 1763.9734540423378,
+     "weight": 0.003120547791905886
+    },
+    {
+     "mu": 20.69138081114789,
+     "phi_i": 1.8869130434782608,
+     "OL": 0.7287388363771914,
+     "chi2_csv": 1762.4064463805407,
+     "weight": 0.006831282234659041
+    },
+    {
+     "mu": 20.69138081114789,
+     "phi_i": 1.8923913043478262,
+     "OL": 0.7260248396251199,
+     "chi2_csv": 1761.0026062186807,
+     "weight": 0.013782952088377813
+    },
+    {
+     "mu": 20.69138081114789,
+     "phi_i": 1.8978695652173914,
+     "OL": 0.722901658471727,
+     "chi2_csv": 1759.7826768960804,
+     "weight": 0.025365681385314504
+    },
+    {
+     "mu": 20.69138081114789,
+     "phi_i": 1.9033478260869565,
+     "OL": 0.7193691729543694,
+     "chi2_csv": 1758.70425391756,
+     "weight": 0.043493374803511835
+    },
+    {
+     "mu": 20.69138081114789,
+     "phi_i": 1.9088260869565217,
+     "OL": 0.7154341144081151,
+     "chi2_csv": 1757.7754212655127,
+     "weight": 0.06920166680779562
+    },
+    {
+     "mu": 20.69138081114789,
+     "phi_i": 1.914304347826087,
+     "OL": 0.7111085572418786,
+     "chi2_csv": 1756.9884143956006,
+     "weight": 0.10256824522572122
+    },
+    {
+     "mu": 20.69138081114789,
+     "phi_i": 1.9197826086956522,
+     "OL": 0.7064086108463273,
+     "chi2_csv": 1756.3106738710776,
+     "weight": 0.14394030231595825
+    },
+    {
+     "mu": 28.01356761198867,
+     "phi_i": 1.8978695652173914,
+     "OL": 0.7020351579654776,
+     "chi2_csv": 1767.0737464763224,
+     "weight": 0.0006622331092486916
+    },
+    {
+     "mu": 28.01356761198867,
+     "phi_i": 1.9033478260869565,
+     "OL": 0.7012191223014487,
+     "chi2_csv": 1764.4107135301456,
+     "weight": 0.0025077321450177256
+    },
+    {
+     "mu": 28.01356761198867,
+     "phi_i": 1.9088260869565217,
+     "OL": 0.7005114655592921,
+     "chi2_csv": 1761.8998098066077,
+     "weight": 0.008800694850085179
+    },
+    {
+     "mu": 28.01356761198867,
+     "phi_i": 1.914304347826087,
+     "OL": 0.6997387594768528,
+     "chi2_csv": 1759.580436914228,
+     "weight": 0.02806482814168196
+    },
+    {
+     "mu": 37.926901907322495,
+     "phi_i": 1.9033478260869565,
+     "OL": 0.6983619996028935,
+     "chi2_csv": 1766.841387978755,
+     "weight": 0.000743818364664664
+    },
+    {
+     "mu": 37.926901907322495,
+     "phi_i": 1.9088260869565217,
+     "OL": 0.697422571928314,
+     "chi2_csv": 1764.0635758759454,
+     "weight": 0.002983054107345197
+    },
+    {
+     "mu": 51.34832907437551,
+     "phi_i": 1.9033478260869565,
+     "OL": 0.6958333635042009,
+     "chi2_csv": 1767.873135017231,
+     "weight": 0.0004440438648565615
+    },
+    {
+     "mu": 51.34832907437551,
+     "phi_i": 1.9088260869565217,
+     "OL": 0.693048094965497,
+     "chi2_csv": 1765.7543967999518,
+     "weight": 0.0012808669866073456
+    },
+    {
+     "mu": 69.51927961775604,
+     "phi_i": 1.8923913043478262,
+     "OL": 0.7127275374545881,
+     "chi2_csv": 1767.3711986150593,
+     "weight": 0.0005707159089508383
+    },
+    {
+     "mu": 69.51927961775604,
+     "phi_i": 1.8978695652173914,
+     "OL": 0.7111678127388504,
+     "chi2_csv": 1765.4437552168965,
+     "weight": 0.0014960943914628985
+    },
+    {
+     "mu": 94.12049672680666,
+     "phi_i": 1.8923913043478262,
+     "OL": 0.7114451840548627,
+     "chi2_csv": 1768.803572689183,
+     "weight": 0.0002788585088089165
+    },
+    {
+     "mu": 94.12049672680666,
+     "phi_i": 1.8978695652173914,
+     "OL": 0.70582063144102,
+     "chi2_csv": 1768.0235803294927,
+     "weight": 0.00041186708832247705
+    },
+    {
+     "mu": 94.12049672680666,
+     "phi_i": 1.9033478260869565,
+     "OL": 0.7003164764573647,
+     "chi2_csv": 1767.0809843242168,
+     "weight": 0.00065984086926912
+    },
+    {
+     "mu": 127.42749857031335,
+     "phi_i": 1.8923913043478262,
+     "OL": 0.712530198904512,
+     "chi2_csv": 1767.3361992249265,
+     "weight": 0.0005807911631464597
+    },
+    {
+     "mu": 127.42749857031335,
+     "phi_i": 1.8978695652173914,
+     "OL": 0.7095967386705848,
+     "chi2_csv": 1766.2099379235879,
+     "weight": 0.0010199632733352089
+    },
+    {
+     "mu": 172.5210549942041,
+     "phi_i": 1.8923913043478262,
+     "OL": 0.7121810937763474,
+     "chi2_csv": 1768.0295489253476,
+     "weight": 0.00041063978645248297
+    },
+    {
+     "mu": 172.5210549942041,
+     "phi_i": 1.8978695652173914,
+     "OL": 0.7085207632327472,
+     "chi2_csv": 1766.8977521685883,
+     "weight": 0.0007231486311332872
+    },
+    {
+     "mu": 233.57214690901213,
+     "phi_i": 1.8923913043478262,
+     "OL": 0.7119153993464293,
+     "chi2_csv": 1768.3534412821755,
+     "weight": 0.0003492437909717205
+    },
+    {
+     "mu": 233.57214690901213,
+     "phi_i": 1.8978695652173914,
+     "OL": 0.707039165461363,
+     "chi2_csv": 1767.4869536980987,
+     "weight": 0.0005386219922749884
+    },
+    {
+     "mu": 316.2277660168379,
+     "phi_i": 1.8978695652173914,
+     "OL": 0.7063406591115619,
+     "chi2_csv": 1766.6572329150513,
+     "weight": 0.0008155595184245806
+    }
+   ],
+   "norm": 1.0,
+   "prob_max_abs_err_vs_classical": 5.551115123125783e-17,
+   "entropy_nats": 2.445649477755988,
+   "effective_n": 11.538040866760223,
+   "uniform_baseline_entropy_nats": 3.7612001156935624,
+   "uniform_norm": 1.0000000000000002,
+   "weyl_residual_d43": 2.892711603733366e-15,
+   "X_unitary": true,
+   "Z_unitary": true,
+   "claim": "none: bookkeeping register, no quantum advantage, not used in verdict"
+  },
+  "lane6-quantum": {
+   "classical_baseline": "analytic: oscillator spectrum n+1/2 and [a,a-dagger]=I-d|top><top| by hand; SU(2) singlet counting by representation theory (4 and 11); U(1) shift algebra by hand (unitarity defect 1, wrap defect 2L+1). Every qudit-matrix number was checked against these, not against itself.",
+   "date": "2026-12-14",
+   "lane": "6-quantum",
+   "negative_control": "G_z scaled by 1.01: closure residual 0.0367 (jmax=1/2) and 0.1643 (jmax=1), both detected above the frozen 1e-3 bar",
+   "qudit_module": "~/workspace/hdqa/athena_hdqa/core/qudit.py (imported: Qudit, shift_operator, phase_operator via weyl_residual, is_unitary)",
+   "registers": [
+    {
+     "d_values": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      16,
+      32
+     ],
+     "max_matrix": "32x32",
+     "qudit_count": 1,
+     "sector": "a: one scalar/KK mode, Fock truncation"
+    },
+    {
+     "d_per_qudit": 3,
+     "qudit_count": 3,
+     "sector": "b: SU(2) trivalent vertex, electric truncation jmax=1/2",
+     "total_dim": 27
+    },
+    {
+     "d_per_qudit": 6,
+     "qudit_count": 3,
+     "sector": "b: SU(2) trivalent vertex, electric truncation jmax=1",
+     "total_dim": 216
+    },
+    {
+     "d_values": [
+      3,
+      5,
+      7,
+      11
+     ],
+     "qudit_count": 1,
+     "sector": "b4: U(1) single link, electric cutoff L=1,2,3,5"
+    }
+   ],
+   "resource_note": "small matrices only (max 216x216), single-threaded BLAS; Yang-Mills untouched",
+   "seed": null,
+   "seed_note": "deterministic; no randomness anywhere in the lane",
+   "simulation": "classical simulation only, exact dense linear algebra"
+  },
+  "lane7-predictions": {
+   "dimension": 24,
+   "cells": [
+    {
+     "index": 0,
+     "r_s_kpc": 0.5,
+     "f": 0.1,
+     "log10_alpha_rs_over_bar": 3.1332644862392707,
+     "phase_rad": 1.640573448620515,
+     "decoded_log10": 3.1332644862392707
+    },
+    {
+     "index": 1,
+     "r_s_kpc": 0.5,
+     "f": 1,
+     "log10_alpha_rs_over_bar": 4.133264486239271,
+     "phase_rad": 2.164172224218814,
+     "decoded_log10": 4.133264486239271
+    },
+    {
+     "index": 2,
+     "r_s_kpc": 0.5,
+     "f": 2,
+     "log10_alpha_rs_over_bar": 4.434294481903252,
+     "phase_rad": 2.3217911613668356,
+     "decoded_log10": 4.434294481903252
+    },
+    {
+     "index": 3,
+     "r_s_kpc": 0.5,
+     "f": 5,
+     "log10_alpha_rs_over_bar": 4.832234490575289,
+     "phase_rad": 2.530152062669091,
+     "decoded_log10": 4.8322344905752885
+    },
+    {
+     "index": 4,
+     "r_s_kpc": 1,
+     "f": 0.1,
+     "log10_alpha_rs_over_bar": 3.1332644862392707,
+     "phase_rad": 1.640573448620515,
+     "decoded_log10": 3.1332644862392707
+    },
+    {
+     "index": 5,
+     "r_s_kpc": 1,
+     "f": 1,
+     "log10_alpha_rs_over_bar": 4.133264486239271,
+     "phase_rad": 2.164172224218814,
+     "decoded_log10": 4.133264486239271
+    },
+    {
+     "index": 6,
+     "r_s_kpc": 1,
+     "f": 2,
+     "log10_alpha_rs_over_bar": 4.434294481903252,
+     "phase_rad": 2.3217911613668356,
+     "decoded_log10": 4.434294481903252
+    },
+    {
+     "index": 7,
+     "r_s_kpc": 1,
+     "f": 5,
+     "log10_alpha_rs_over_bar": 4.832234490575289,
+     "phase_rad": 2.530152062669091,
+     "decoded_log10": 4.8322344905752885
+    },
+    {
+     "index": 8,
+     "r_s_kpc": 3,
+     "f": 0.1,
+     "log10_alpha_rs_over_bar": 3.1332644862392707,
+     "phase_rad": 1.640573448620515,
+     "decoded_log10": 3.1332644862392707
+    },
+    {
+     "index": 9,
+     "r_s_kpc": 3,
+     "f": 1,
+     "log10_alpha_rs_over_bar": 4.133264486239271,
+     "phase_rad": 2.164172224218814,
+     "decoded_log10": 4.133264486239271
+    },
+    {
+     "index": 10,
+     "r_s_kpc": 3,
+     "f": 2,
+     "log10_alpha_rs_over_bar": 4.434294481903252,
+     "phase_rad": 2.3217911613668356,
+     "decoded_log10": 4.434294481903252
+    },
+    {
+     "index": 11,
+     "r_s_kpc": 3,
+     "f": 5,
+     "log10_alpha_rs_over_bar": 4.832234490575289,
+     "phase_rad": 2.530152062669091,
+     "decoded_log10": 4.8322344905752885
+    },
+    {
+     "index": 12,
+     "r_s_kpc": 10,
+     "f": 0.1,
+     "log10_alpha_rs_over_bar": 3.1332644862392707,
+     "phase_rad": 1.640573448620515,
+     "decoded_log10": 3.1332644862392707
+    },
+    {
+     "index": 13,
+     "r_s_kpc": 10,
+     "f": 1,
+     "log10_alpha_rs_over_bar": 4.133264486239271,
+     "phase_rad": 2.164172224218814,
+     "decoded_log10": 4.133264486239271
+    },
+    {
+     "index": 14,
+     "r_s_kpc": 10,
+     "f": 2,
+     "log10_alpha_rs_over_bar": 4.434294481903252,
+     "phase_rad": 2.3217911613668356,
+     "decoded_log10": 4.434294481903252
+    },
+    {
+     "index": 15,
+     "r_s_kpc": 10,
+     "f": 5,
+     "log10_alpha_rs_over_bar": 4.832234490575289,
+     "phase_rad": 2.530152062669091,
+     "decoded_log10": 4.8322344905752885
+    },
+    {
+     "index": 16,
+     "r_s_kpc": 30,
+     "f": 0.1,
+     "log10_alpha_rs_over_bar": 3.1332644862392707,
+     "phase_rad": 1.640573448620515,
+     "decoded_log10": 3.1332644862392707
+    },
+    {
+     "index": 17,
+     "r_s_kpc": 30,
+     "f": 1,
+     "log10_alpha_rs_over_bar": 4.133264486239271,
+     "phase_rad": 2.164172224218814,
+     "decoded_log10": 4.133264486239271
+    },
+    {
+     "index": 18,
+     "r_s_kpc": 30,
+     "f": 2,
+     "log10_alpha_rs_over_bar": 4.434294481903252,
+     "phase_rad": 2.3217911613668356,
+     "decoded_log10": 4.434294481903252
+    },
+    {
+     "index": 19,
+     "r_s_kpc": 30,
+     "f": 5,
+     "log10_alpha_rs_over_bar": 4.832234490575289,
+     "phase_rad": 2.530152062669091,
+     "decoded_log10": 4.8322344905752885
+    },
+    {
+     "index": 20,
+     "r_s_kpc": 100,
+     "f": 0.1,
+     "log10_alpha_rs_over_bar": 3.1332644862392707,
+     "phase_rad": 1.640573448620515,
+     "decoded_log10": 3.1332644862392707
+    },
+    {
+     "index": 21,
+     "r_s_kpc": 100,
+     "f": 1,
+     "log10_alpha_rs_over_bar": 4.133264486239271,
+     "phase_rad": 2.164172224218814,
+     "decoded_log10": 4.133264486239271
+    },
+    {
+     "index": 22,
+     "r_s_kpc": 100,
+     "f": 2,
+     "log10_alpha_rs_over_bar": 4.434294481903252,
+     "phase_rad": 2.3217911613668356,
+     "decoded_log10": 4.434294481903252
+    },
+    {
+     "index": 23,
+     "r_s_kpc": 100,
+     "f": 5,
+     "log10_alpha_rs_over_bar": 4.832234490575289,
+     "phase_rad": 2.530152062669091,
+     "decoded_log10": 4.8322344905752885
+    }
+   ],
+   "norm": 1.0000000000000002,
+   "diagonal_unitary": true,
+   "shift_unitary": true,
+   "phase_unitary": true,
+   "weyl_residual_d24": 1.2462222543165673e-15,
+   "max_roundtrip_error": 8.881784197001252e-16,
+   "probabilities_unchanged": true,
+   "classical_baseline_sha256": "e81bdb52ba173ce26aeae50d757128b884eef4fa217099d4f118a0c91d986b87",
+   "honesty": "classical simulation of a d=24 register; encoding/bookkeeping integrity only, no quantum hardware, speedup, or physical evidence"
+  }
+ }
+}

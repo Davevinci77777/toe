@@ -1,0 +1,24 @@
+C1 cells=24 all FAIL=True
+ f=0.1: alpha_best=0.1 (1000x bar) alpha(r_s)=0.1359 gamma-1=-0.1818 Cassini -7906 sigma  eta(r_s)=0.9048
+ f=1: alpha_best=1 (10000x bar) alpha(r_s)=1.3591 gamma-1=-1.0000 Cassini -43479 sigma  eta(r_s)=0.3333
+ f=2: alpha_best=2 (20000x bar) alpha(r_s)=2.7183 gamma-1=-1.3333 Cassini -57972 sigma  eta(r_s)=0.0000
+ f=5: alpha_best=5 (50000x bar) alpha(r_s)=6.7957 gamma-1=-1.6667 Cassini -72465 sigma  eta(r_s)=-0.4286
+ r_s=0.5 kpc: m0=1.279e-26 eV  ISLdev(1AU)=4.701e-17 M_c/m0=3.693e+37  GWdisp=-4.782e-28
+ r_s=1 kpc: m0=6.395e-27 eV  ISLdev(1AU)=1.175e-17 M_c/m0=7.386e+37  GWdisp=-1.196e-28
+ r_s=3 kpc: m0=2.132e-27 eV  ISLdev(1AU)=1.306e-18 M_c/m0=2.216e+38  GWdisp=-1.328e-29
+ r_s=10 kpc: m0=6.395e-28 eV  ISLdev(1AU)=1.175e-19 M_c/m0=7.386e+38  GWdisp=-1.196e-30
+ r_s=30 kpc: m0=2.132e-28 eV  ISLdev(1AU)=1.306e-20 M_c/m0=2.216e+39  GWdisp=-1.328e-31
+ r_s=100 kpc: m0=6.395e-29 eV  ISLdev(1AU)=1.175e-21 M_c/m0=7.386e+39  GWdisp=-1.196e-32
+KK {
+ "M_c_GeV": 472.3,
+ "frozen_bar_TeV": 10.0,
+ "bar_over_Mc": 21.172983273343213,
+ "length_m": 4.178000855388524e-19,
+ "frequency_Hz": 1.1420163192918196e+26,
+ "frequency_over_100Hz": 1.1420163192918196e+24,
+ "lab_scale_50um_over_length": 119674460897998.94,
+ "verdict": "FAIL frozen M_c>10TeV bar"
+}
+GW mu illustrative {'1% loss over 40 Mpc': 0.0002512583963375363, '10% loss over 40 Mpc': 0.002634012891445657}
+qudit d=24 unitary=True weyl=1.246e-15 roundtrip=8.882e-16 probs_unchanged=True
+OK

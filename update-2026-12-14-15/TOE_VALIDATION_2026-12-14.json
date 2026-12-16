@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-14",
+  "source_sha256": "27bca2412eb0c8a641b77656612b23a39ba33fc1f7386294382b49186bb6e964",
+  "lines": 6862,
+  "counts": {
+    "VALIDATED": 0,
+    "PARTIAL": 3,
+    "FAILED": 0,
+    "NOT ESTABLISHED": 3,
+    "UNPOSED": 1
+  },
+  "rows": [
+    {
+      "row": "stability",
+      "grade": "NOT ESTABLISHED",
+      "method": "statement read; RS ledger; no K spectrum"
+    },
+    {
+      "row": "internal_geometry",
+      "grade": "NOT ESTABLISHED",
+      "method": "GAUGEC-001 rerun; 8 candidates; no joint pure pass"
+    },
+    {
+      "row": "gauge",
+      "grade": "PARTIAL",
+      "method": "GAUGEC + FORCES-003 reruns; 472.3 GeV vs >10 TeV"
+    },
+    {
+      "row": "matter",
+      "grade": "NOT ESTABLISHED",
+      "method": "statement/index screen; no explicit Dirac solve"
+    },
+    {
+      "row": "galactic",
+      "grade": "PARTIAL",
+      "method": "SPARC 44 holdout rerun; ORIG 2.16 SQ 1.45 BURK 2.88 null 58.42; rs fitted"
+    },
+    {
+      "row": "cosmology",
+      "grade": "PARTIAL",
+      "method": "Pantheon rerun; B1 0/480 B2 0/480 B3 43/480; CMB layers null; no perturbations"
+    },
+    {
+      "row": "quantum",
+      "grade": "UNPOSED",
+      "method": "text audit; S_Q undefined"
+    }
+  ],
+  "overall": "PARTIAL research architecture; NOT ESTABLISHED as unified theory",
+  "fresh_reruns": [
+    "qg",
+    "gaugec",
+    "forces003",
+    "sparc_holdout",
+    "pantheon_exp001"
+  ],
+  "result_verified": [
+    "B1",
+    "B2",
+    "B3",
+    "CMB Leg A",
+    "CMB Leg B",
+    "RS-001 ledger"
+  ]
+}

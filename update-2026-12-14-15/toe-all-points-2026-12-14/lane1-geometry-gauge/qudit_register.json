@@ -1,0 +1,742 @@
+{
+  "registers": {
+    "candidate": {
+      "dimension": 4,
+      "values": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "m": {
+      "dimension": 9,
+      "values": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "n": {
+      "dimension": 9,
+      "values": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "log10W": {
+      "dimension": 5,
+      "values": [
+        -4,
+        -2,
+        0,
+        2,
+        4
+      ]
+    },
+    "mode": {
+      "dimension": 3,
+      "values": [
+        "fitted",
+        "equal",
+        "prior_ratios"
+      ]
+    }
+  },
+  "total_basis_tuples": 4860,
+  "seed": null,
+  "deterministic": true,
+  "code": "~/workspace/hdqa/athena_hdqa/core/qudit.py (Qudit, shift_operator, phase_operator)",
+  "integrity": {
+    "4": {
+      "shift_unitary": true,
+      "phase_unitary": true
+    },
+    "9": {
+      "shift_unitary": true,
+      "phase_unitary": true
+    },
+    "5": {
+      "shift_unitary": true,
+      "phase_unitary": true
+    },
+    "3": {
+      "shift_unitary": true,
+      "phase_unitary": true
+    }
+  },
+  "classical_baseline_match": true,
+  "gauge_bar_survivors": [
+    [
+      "A",
+      0,
+      0,
+      0,
+      "fitted",
+      "no chiral index"
+    ],
+    [
+      "B",
+      -4,
+      -4,
+      0,
+      "fitted",
+      "6D index -9"
+    ],
+    [
+      "B",
+      -4,
+      -3,
+      0,
+      "fitted",
+      "6D index -6"
+    ],
+    [
+      "B",
+      -4,
+      -2,
+      0,
+      "fitted",
+      "6D index -3"
+    ],
+    [
+      "B",
+      -4,
+      -1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -4,
+      0,
+      0,
+      "fitted",
+      "6D index 3"
+    ],
+    [
+      "B",
+      -4,
+      1,
+      0,
+      "fitted",
+      "6D index 6"
+    ],
+    [
+      "B",
+      -4,
+      2,
+      0,
+      "fitted",
+      "6D index 9"
+    ],
+    [
+      "B",
+      -4,
+      3,
+      0,
+      "fitted",
+      "6D index 12"
+    ],
+    [
+      "B",
+      -4,
+      4,
+      0,
+      "fitted",
+      "6D index 15"
+    ],
+    [
+      "B",
+      -3,
+      -4,
+      0,
+      "fitted",
+      "6D index -3"
+    ],
+    [
+      "B",
+      -3,
+      -3,
+      0,
+      "fitted",
+      "6D index -2"
+    ],
+    [
+      "B",
+      -3,
+      -2,
+      0,
+      "fitted",
+      "6D index -1"
+    ],
+    [
+      "B",
+      -3,
+      -1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -3,
+      0,
+      0,
+      "fitted",
+      "6D index 1"
+    ],
+    [
+      "B",
+      -3,
+      1,
+      0,
+      "fitted",
+      "6D index 2"
+    ],
+    [
+      "B",
+      -3,
+      2,
+      0,
+      "fitted",
+      "6D index 3"
+    ],
+    [
+      "B",
+      -3,
+      3,
+      0,
+      "fitted",
+      "6D index 4"
+    ],
+    [
+      "B",
+      -3,
+      4,
+      0,
+      "fitted",
+      "6D index 5"
+    ],
+    [
+      "B",
+      -2,
+      -4,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -2,
+      -3,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -2,
+      -2,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -2,
+      -1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -2,
+      0,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -2,
+      1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -2,
+      2,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -2,
+      3,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -2,
+      4,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -1,
+      -4,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -1,
+      -3,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -1,
+      -2,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -1,
+      -1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -1,
+      0,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -1,
+      1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -1,
+      2,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -1,
+      3,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      -1,
+      4,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      0,
+      -4,
+      0,
+      "fitted",
+      "6D index -3"
+    ],
+    [
+      "B",
+      0,
+      -3,
+      0,
+      "fitted",
+      "6D index -2"
+    ],
+    [
+      "B",
+      0,
+      -2,
+      0,
+      "fitted",
+      "6D index -1"
+    ],
+    [
+      "B",
+      0,
+      -1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      0,
+      0,
+      0,
+      "fitted",
+      "6D index 1"
+    ],
+    [
+      "B",
+      0,
+      1,
+      0,
+      "fitted",
+      "6D index 2"
+    ],
+    [
+      "B",
+      0,
+      2,
+      0,
+      "fitted",
+      "6D index 3"
+    ],
+    [
+      "B",
+      0,
+      3,
+      0,
+      "fitted",
+      "6D index 4"
+    ],
+    [
+      "B",
+      0,
+      4,
+      0,
+      "fitted",
+      "6D index 5"
+    ],
+    [
+      "B",
+      1,
+      -4,
+      0,
+      "fitted",
+      "6D index -9"
+    ],
+    [
+      "B",
+      1,
+      -3,
+      0,
+      "fitted",
+      "6D index -6"
+    ],
+    [
+      "B",
+      1,
+      -2,
+      0,
+      "fitted",
+      "6D index -3"
+    ],
+    [
+      "B",
+      1,
+      -1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      1,
+      0,
+      0,
+      "fitted",
+      "6D index 3"
+    ],
+    [
+      "B",
+      1,
+      1,
+      0,
+      "fitted",
+      "6D index 6"
+    ],
+    [
+      "B",
+      1,
+      2,
+      0,
+      "fitted",
+      "6D index 9"
+    ],
+    [
+      "B",
+      1,
+      3,
+      0,
+      "fitted",
+      "6D index 12"
+    ],
+    [
+      "B",
+      1,
+      4,
+      0,
+      "fitted",
+      "6D index 15"
+    ],
+    [
+      "B",
+      2,
+      -4,
+      0,
+      "fitted",
+      "6D index -18"
+    ],
+    [
+      "B",
+      2,
+      -3,
+      0,
+      "fitted",
+      "6D index -12"
+    ],
+    [
+      "B",
+      2,
+      -2,
+      0,
+      "fitted",
+      "6D index -6"
+    ],
+    [
+      "B",
+      2,
+      -1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      2,
+      0,
+      0,
+      "fitted",
+      "6D index 6"
+    ],
+    [
+      "B",
+      2,
+      1,
+      0,
+      "fitted",
+      "6D index 12"
+    ],
+    [
+      "B",
+      2,
+      2,
+      0,
+      "fitted",
+      "6D index 18"
+    ],
+    [
+      "B",
+      2,
+      3,
+      0,
+      "fitted",
+      "6D index 24"
+    ],
+    [
+      "B",
+      2,
+      4,
+      0,
+      "fitted",
+      "6D index 30"
+    ],
+    [
+      "B",
+      3,
+      -4,
+      0,
+      "fitted",
+      "6D index -30"
+    ],
+    [
+      "B",
+      3,
+      -3,
+      0,
+      "fitted",
+      "6D index -20"
+    ],
+    [
+      "B",
+      3,
+      -2,
+      0,
+      "fitted",
+      "6D index -10"
+    ],
+    [
+      "B",
+      3,
+      -1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      3,
+      0,
+      0,
+      "fitted",
+      "6D index 10"
+    ],
+    [
+      "B",
+      3,
+      1,
+      0,
+      "fitted",
+      "6D index 20"
+    ],
+    [
+      "B",
+      3,
+      2,
+      0,
+      "fitted",
+      "6D index 30"
+    ],
+    [
+      "B",
+      3,
+      3,
+      0,
+      "fitted",
+      "6D index 40"
+    ],
+    [
+      "B",
+      3,
+      4,
+      0,
+      "fitted",
+      "6D index 50"
+    ],
+    [
+      "B",
+      4,
+      -4,
+      0,
+      "fitted",
+      "6D index -45"
+    ],
+    [
+      "B",
+      4,
+      -3,
+      0,
+      "fitted",
+      "6D index -30"
+    ],
+    [
+      "B",
+      4,
+      -2,
+      0,
+      "fitted",
+      "6D index -15"
+    ],
+    [
+      "B",
+      4,
+      -1,
+      0,
+      "fitted",
+      "6D index 0"
+    ],
+    [
+      "B",
+      4,
+      0,
+      0,
+      "fitted",
+      "6D index 15"
+    ],
+    [
+      "B",
+      4,
+      1,
+      0,
+      "fitted",
+      "6D index 30"
+    ],
+    [
+      "B",
+      4,
+      2,
+      0,
+      "fitted",
+      "6D index 45"
+    ],
+    [
+      "B",
+      4,
+      3,
+      0,
+      "fitted",
+      "6D index 60"
+    ],
+    [
+      "B",
+      4,
+      4,
+      0,
+      "fitted",
+      "6D index 75"
+    ]
+  ],
+  "joint_gauge_plus_3gen_chiral_survivors": [],
+  "claim": "classical simulation / explicit multi-state encoding only; evaluation is classical per basis index; no quantum, speedup, or evidence-by-qudit claim"
+}

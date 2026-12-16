@@ -1,0 +1,12 @@
+{
+ "d": 13,
+ "count": 3,
+ "seed": 0,
+ "encoding": "flux -6..6 per T2 factor",
+ "state_dim": 2197,
+ "classical_baseline": 12,
+ "qudit_result": 12,
+ "equal": true,
+ "note": "classical multi-state encoding (numpy state vector); no quantum hardware, no speedup claim",
+ "weyl_residual_d13": 7.130536482749599e-16
+}

@@ -1,0 +1,32 @@
+{
+  "predicates": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4_spectra_as_predicted": true,
+    "a4_window_K5_pass_iff_d_ge_10": true,
+    "a5": true,
+    "b1": true,
+    "b2": true,
+    "b3": true,
+    "b4": true,
+    "b5_negative_control_detected": true
+  },
+  "runtime_s": 0.684
+}
+d  defect_norm  coherent_defect  Hxp_first5_err  spurious
+2 2.0 1.000e+00 None 0.5
+3 3.0 6.000e-01 None 1.0
+4 4.0 2.500e-01 None 1.5
+5 5.0 7.692e-02 1.0000000000000009 2.0
+8 8.0 5.839e-04 1.0 3.5
+9 9.0 8.212e-05 0.5 4.0
+10 10.0 1.014e-05 8.881784197001252e-16 4.5
+16 16.0 4.501e-12 8.881784197001252e-16 7.5
+32 32.0 1.432e-33 8.881784197001252e-16 15.5
+SU2 jmax 0.5 dim 27 phys 4 closure 0.0 HE_phys [0.0, 0.75, 0.75, 0.75] negctl 0.036742346141747796
+SU2 jmax 1.0 dim 216 phys 11 closure 3.787797211270312e-15 HE_phys [0.0, 0.75, 0.75, 0.75, 1.75, 1.75, 1.75, 2.0, 2.0, 2.0, 3.0] negctl 0.16431676725154726
+U1 L 1 U_defect 1.0 X_wrap 3.0
+U1 L 2 U_defect 1.0 X_wrap 5.0
+U1 L 3 U_defect 1.0 X_wrap 7.0
+U1 L 5 U_defect 1.0 X_wrap 11.0

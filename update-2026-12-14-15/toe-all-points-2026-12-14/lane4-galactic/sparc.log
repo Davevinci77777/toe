@@ -1,0 +1,35 @@
+galaxies=44 points=1341
+null 0.3s total_chi2=352687.8
+yukawa 1.1s total_chi2=72746.4
+orig 0.8s total_chi2=7042.5
+sq 0.6s total_chi2=6166.4
+burk 10.1s total_chi2=49441.1
+mond_fixed 0.3s total_chi2=113378.8
+orig_universal_rs 15.2s best_global=0.5 total_chi2=12486.3
+mond_global_a0 6.9s best_global=3155.5666000491424 total_chi2=112379.6
+exp_universal_V 19.5s best_global=155.0 total_chi2=92974.5
+
+N=44 points=1341
+null                 median=58.42 mean=184.73 total_chi2=352687.8 k=44 AIC=352775.8 wins=0
+yukawa               median=10.36 mean=37.93 total_chi2=72746.4 k=132 AIC=73010.4 wins=0
+orig                 median=2.16 mean=3.85 total_chi2=7042.5 k=132 AIC=7306.5 wins=11
+sq                   median=1.45 mean=3.02 total_chi2=6166.4 k=132 AIC=6430.4 wins=27
+burk                 median=2.88 mean=21.27 total_chi2=49441.1 k=132 AIC=49705.1 wins=5
+mond_fixed           median=8.66 mean=50.97 total_chi2=113378.8 k=44 AIC=113466.8 wins=0
+orig_universal_rs    median=3.17 mean=7.96 total_chi2=12486.3 k=89 AIC=12664.3 wins=1
+mond_global_a0       median=7.20 mean=50.63 total_chi2=112379.6 k=45 AIC=112469.6 wins=0
+exp_universal_V      median=15.09 mean=49.98 total_chi2=92974.5 k=45 AIC=93064.5 wins=0
+bars {
+  "B-YUK_yukawa_median<=3.0": false,
+  "B-UNI_universal_rs_median<=3.0": false,
+  "B-MOND_mond_fixed_median<=3.0": false,
+  "B-EXP_exp_universal_V_median<=3.0": false,
+  "B-AIC_mond_fixed_AIC<yukawa_AIC": false,
+  "CONTROL_null_median>=10x_sq": true
+}
+best rs=0.500 kpc  best a0=3156  best Vu=155.0 km/s
+pergal rs {'min': 0.5000000000000001, 'median': 2.4819546293040453, 'max': 99.99999999999999, 'p16': 0.5000000000000001, 'p84': 14.079133619817242}
+pergal Vinf {'min': 111.9860571001479, 'median': 201.8033179221316, 'max': 399.9999999999964}
+yuk alpha {'min': 0.15284834603003197, 'median': 6.960088186420574, 'max': 29.999999999999996} rs {'min': 0.5000000000000671, 'median': 99.99999999999936, 'max': 99.99999999999999}
+akaike weights {'null': 0.0, 'yukawa': 0.0, 'orig': 0.0, 'sq': 1.0, 'orig_universal_rs': 0.0, 'mond_fixed': 0.0, 'exp_universal_V': 0.0, 'burk': 0.0}
+TOTAL 54.8s DONE

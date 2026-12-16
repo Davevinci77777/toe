@@ -1,0 +1,338 @@
+{
+  "spec": "SPEC.md",
+  "seed": null,
+  "simulation": "classical only",
+  "qudit_module": "/home/hatch/workspace/hdqa/athena_hdqa/core/qudit.py",
+  "a_oscillator": [
+    {
+      "d": 2,
+      "qudits": 1,
+      "a1_commutator_identity_residual": 0.0,
+      "a1_defect_operator_norm": 2.0,
+      "a1_trace_commutator_xp": [
+        0.0,
+        0.0
+      ],
+      "a2_coherent_alpha1_defect_expectation": 0.9999999999999998,
+      "a3_min_eig_H_N": 0.5,
+      "a3_min_eig_H_xp": 0.4999999999999999,
+      "a4_H_N_spectrum_max_err_vs_n_plus_half": 0.0,
+      "a4_H_xp_spectrum_max_err_vs_prediction": 1.1102230246251565e-16,
+      "a4_H_xp_spurious_top_level": 0.5,
+      "a4_H_xp_sorted_first5_error": null,
+      "a4_window_K5_pass": false,
+      "a5_weyl_residual": 2.4492935982947064e-16,
+      "a5_X_unitary": true,
+      "a5_Z_unitary": true
+    },
+    {
+      "d": 3,
+      "qudits": 1,
+      "a1_commutator_identity_residual": 6.280369834735101e-16,
+      "a1_defect_operator_norm": 3.0,
+      "a1_trace_commutator_xp": [
+        0.0,
+        0.0
+      ],
+      "a2_coherent_alpha1_defect_expectation": 0.6,
+      "a3_min_eig_H_N": 0.5,
+      "a3_min_eig_H_xp": 0.4999999999999999,
+      "a4_H_N_spectrum_max_err_vs_n_plus_half": 4.440892098500626e-16,
+      "a4_H_xp_spectrum_max_err_vs_prediction": 1.1102230246251565e-16,
+      "a4_H_xp_spurious_top_level": 1.0,
+      "a4_H_xp_sorted_first5_error": null,
+      "a4_window_K5_pass": false,
+      "a5_weyl_residual": 6.497413668604471e-16,
+      "a5_X_unitary": true,
+      "a5_Z_unitary": true
+    },
+    {
+      "d": 4,
+      "qudits": 1,
+      "a1_commutator_identity_residual": 1.0877919644084146e-15,
+      "a1_defect_operator_norm": 4.0,
+      "a1_trace_commutator_xp": [
+        0.0,
+        0.0
+      ],
+      "a2_coherent_alpha1_defect_expectation": 0.25,
+      "a3_min_eig_H_N": 0.5,
+      "a3_min_eig_H_xp": 0.4999999999999999,
+      "a4_H_N_spectrum_max_err_vs_n_plus_half": 4.440892098500626e-16,
+      "a4_H_xp_spectrum_max_err_vs_prediction": 2.220446049250313e-16,
+      "a4_H_xp_spurious_top_level": 1.5,
+      "a4_H_xp_sorted_first5_error": null,
+      "a4_window_K5_pass": false,
+      "a5_weyl_residual": 2.4492935982947064e-16,
+      "a5_X_unitary": true,
+      "a5_Z_unitary": true
+    },
+    {
+      "d": 5,
+      "qudits": 1,
+      "a1_commutator_identity_residual": 1.0877919644084146e-15,
+      "a1_defect_operator_norm": 5.0,
+      "a1_trace_commutator_xp": [
+        0.0,
+        0.0
+      ],
+      "a2_coherent_alpha1_defect_expectation": 0.07692307692307696,
+      "a3_min_eig_H_N": 0.5,
+      "a3_min_eig_H_xp": 0.4999999999999999,
+      "a4_H_N_spectrum_max_err_vs_n_plus_half": 4.440892098500626e-16,
+      "a4_H_xp_spectrum_max_err_vs_prediction": 8.881784197001252e-16,
+      "a4_H_xp_spurious_top_level": 2.0,
+      "a4_H_xp_sorted_first5_error": 1.0000000000000009,
+      "a4_window_K5_pass": false,
+      "a5_weyl_residual": 2.0014830212433605e-16,
+      "a5_X_unitary": true,
+      "a5_Z_unitary": true
+    },
+    {
+      "d": 8,
+      "qudits": 1,
+      "a1_commutator_identity_residual": 3.011959563148489e-15,
+      "a1_defect_operator_norm": 8.0,
+      "a1_trace_commutator_xp": [
+        0.0,
+        4.440892098500626e-16
+      ],
+      "a2_coherent_alpha1_defect_expectation": 0.000583941605839416,
+      "a3_min_eig_H_N": 0.5,
+      "a3_min_eig_H_xp": 0.4999999999999999,
+      "a4_H_N_spectrum_max_err_vs_n_plus_half": 8.881784197001252e-16,
+      "a4_H_xp_spectrum_max_err_vs_prediction": 1.7763568394002505e-15,
+      "a4_H_xp_spurious_top_level": 3.5,
+      "a4_H_xp_sorted_first5_error": 1.0,
+      "a4_window_K5_pass": false,
+      "a5_weyl_residual": 7.406111315403549e-16,
+      "a5_X_unitary": true,
+      "a5_Z_unitary": true
+    },
+    {
+      "d": 9,
+      "qudits": 1,
+      "a1_commutator_identity_residual": 3.4967619351230766e-15,
+      "a1_defect_operator_norm": 9.0,
+      "a1_trace_commutator_xp": [
+        0.0,
+        0.0
+      ],
+      "a2_coherent_alpha1_defect_expectation": 8.211603908723459e-05,
+      "a3_min_eig_H_N": 0.5,
+      "a3_min_eig_H_xp": 0.4999999999999999,
+      "a4_H_N_spectrum_max_err_vs_n_plus_half": 1.7763568394002505e-15,
+      "a4_H_xp_spectrum_max_err_vs_prediction": 1.7763568394002505e-15,
+      "a4_H_xp_spurious_top_level": 4.0,
+      "a4_H_xp_sorted_first5_error": 0.5,
+      "a4_window_K5_pass": false,
+      "a5_weyl_residual": 6.77599954797753e-16,
+      "a5_X_unitary": true,
+      "a5_Z_unitary": true
+    },
+    {
+      "d": 10,
+      "qudits": 1,
+      "a1_commutator_identity_residual": 3.4967619351230766e-15,
+      "a1_defect_operator_norm": 10.0,
+      "a1_trace_commutator_xp": [
+        0.0,
+        0.0
+      ],
+      "a2_coherent_alpha1_defect_expectation": 1.0137772325909104e-05,
+      "a3_min_eig_H_N": 0.5,
+      "a3_min_eig_H_xp": 0.4999999999999999,
+      "a4_H_N_spectrum_max_err_vs_n_plus_half": 1.7763568394002505e-15,
+      "a4_H_xp_spectrum_max_err_vs_prediction": 1.7763568394002505e-15,
+      "a4_H_xp_spurious_top_level": 4.5,
+      "a4_H_xp_sorted_first5_error": 8.881784197001252e-16,
+      "a4_window_K5_pass": true,
+      "a5_weyl_residual": 5.266250202865052e-16,
+      "a5_X_unitary": true,
+      "a5_Z_unitary": true
+    },
+    {
+      "d": 16,
+      "qudits": 1,
+      "a1_commutator_identity_residual": 5.582114810376975e-15,
+      "a1_defect_operator_norm": 16.0,
+      "a1_trace_commutator_xp": [
+        0.0,
+        0.0
+      ],
+      "a2_coherent_alpha1_defect_expectation": 4.501174912333517e-12,
+      "a3_min_eig_H_N": 0.5,
+      "a3_min_eig_H_xp": 0.4999999999999999,
+      "a4_H_N_spectrum_max_err_vs_n_plus_half": 1.7763568394002505e-15,
+      "a4_H_xp_spectrum_max_err_vs_prediction": 3.552713678800501e-15,
+      "a4_H_xp_spurious_top_level": 7.5,
+      "a4_H_xp_sorted_first5_error": 8.881784197001252e-16,
+      "a4_window_K5_pass": true,
+      "a5_weyl_residual": 8.54583310691029e-16,
+      "a5_X_unitary": true,
+      "a5_Z_unitary": true
+    },
+    {
+      "d": 32,
+      "qudits": 1,
+      "a1_commutator_identity_residual": 1.6073330285285666e-14,
+      "a1_defect_operator_norm": 32.0,
+      "a1_trace_commutator_xp": [
+        0.0,
+        0.0
+      ],
+      "a2_coherent_alpha1_defect_expectation": 1.431639682180177e-33,
+      "a3_min_eig_H_N": 0.5,
+      "a3_min_eig_H_xp": 0.4999999999999999,
+      "a4_H_N_spectrum_max_err_vs_n_plus_half": 3.552713678800501e-15,
+      "a4_H_xp_spectrum_max_err_vs_prediction": 7.105427357601002e-15,
+      "a4_H_xp_spurious_top_level": 15.5,
+      "a4_H_xp_sorted_first5_error": 8.881784197001252e-16,
+      "a4_window_K5_pass": true,
+      "a5_weyl_residual": 9.363136817782114e-16,
+      "a5_X_unitary": true,
+      "a5_Z_unitary": true
+    }
+  ],
+  "b_su2": [
+    {
+      "jmax": 0.5,
+      "link_d": 3,
+      "qudits": 3,
+      "total_dim": 27,
+      "b1_closure_residuals": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "b2_G2_min_eig": 0.0,
+      "b2_G2_max_eig": 3.75,
+      "b2_physical_dim": 4,
+      "b2_predicted_physical_dim": 4,
+      "b2_first_nonzero_G2_eig": 0.7499999999999992,
+      "b3_HE_G_commutator_residuals": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "b3_HE_min_eig": 0.0,
+      "b3_physical_HE_spectrum": [
+        0.0,
+        0.75,
+        0.75,
+        0.75
+      ],
+      "b5_negative_control_Gz_x1p01_closure_residual": 0.036742346141747796
+    },
+    {
+      "jmax": 1.0,
+      "link_d": 6,
+      "qudits": 3,
+      "total_dim": 216,
+      "b1_closure_residuals": [
+        3.787797211270312e-15,
+        1.2755491433176288e-15,
+        1.2755491433176288e-15
+      ],
+      "b2_G2_min_eig": -1.3322351436022856e-15,
+      "b2_G2_max_eig": 12.000000000000012,
+      "b2_physical_dim": 11,
+      "b2_predicted_physical_dim": 11,
+      "b2_first_nonzero_G2_eig": 0.749999999999997,
+      "b3_HE_G_commutator_residuals": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "b3_HE_min_eig": 0.0,
+      "b3_physical_HE_spectrum": [
+        0.0,
+        0.75,
+        0.75,
+        0.75,
+        1.75,
+        1.75,
+        1.75,
+        2.0,
+        2.0,
+        2.0,
+        3.0
+      ],
+      "b5_negative_control_Gz_x1p01_closure_residual": 0.16431676725154726,
+      "b3_predicted_physical_HE_spectrum": [
+        0,
+        0.75,
+        0.75,
+        0.75,
+        1.75,
+        1.75,
+        1.75,
+        2,
+        2,
+        2,
+        3
+      ],
+      "b3_physical_spectrum_max_err": 0.0
+    }
+  ],
+  "b_u1": [
+    {
+      "L": 1,
+      "d": 3,
+      "qudits": 1,
+      "truncated_U_commutator_residual_EU_minus_U": 0.0,
+      "truncated_U_unitarity_identity_residual": 0.0,
+      "truncated_U_unitarity_defect_norm": 1.0,
+      "cyclic_X_unitary": true,
+      "cyclic_X_wrap_defect_frobenius": 3.0,
+      "cyclic_X_wrap_defect_predicted": 3
+    },
+    {
+      "L": 2,
+      "d": 5,
+      "qudits": 1,
+      "truncated_U_commutator_residual_EU_minus_U": 0.0,
+      "truncated_U_unitarity_identity_residual": 0.0,
+      "truncated_U_unitarity_defect_norm": 1.0,
+      "cyclic_X_unitary": true,
+      "cyclic_X_wrap_defect_frobenius": 5.0,
+      "cyclic_X_wrap_defect_predicted": 5
+    },
+    {
+      "L": 3,
+      "d": 7,
+      "qudits": 1,
+      "truncated_U_commutator_residual_EU_minus_U": 0.0,
+      "truncated_U_unitarity_identity_residual": 0.0,
+      "truncated_U_unitarity_defect_norm": 1.0,
+      "cyclic_X_unitary": true,
+      "cyclic_X_wrap_defect_frobenius": 7.0,
+      "cyclic_X_wrap_defect_predicted": 7
+    },
+    {
+      "L": 5,
+      "d": 11,
+      "qudits": 1,
+      "truncated_U_commutator_residual_EU_minus_U": 0.0,
+      "truncated_U_unitarity_identity_residual": 0.0,
+      "truncated_U_unitarity_defect_norm": 1.0,
+      "cyclic_X_unitary": true,
+      "cyclic_X_wrap_defect_frobenius": 11.0,
+      "cyclic_X_wrap_defect_predicted": 11
+    }
+  ],
+  "predicates": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4_spectra_as_predicted": true,
+    "a4_window_K5_pass_iff_d_ge_10": true,
+    "a5": true,
+    "b1": true,
+    "b2": true,
+    "b3": true,
+    "b4": true,
+    "b5_negative_control_detected": true
+  },
+  "runtime_s": 0.684
+}

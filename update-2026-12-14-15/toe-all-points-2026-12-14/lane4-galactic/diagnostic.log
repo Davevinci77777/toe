@@ -1,0 +1,12 @@
+mond Ups: median 0.652 at upper bound 2.0: 4 /44  at lower: 0
+orig Ups: median 0.377 at upper: 0 at lower: 8
+orig r_s at lower bound 0.5: 14  at upper 100: 3
+yukawa r_s at upper 100: 31 /44 (massless limit preferred)
+universal r_s profile (kpc,total chi2) first 10: [(0.5, 12486), (0.57, 12565), (0.65, 12762), (0.74, 13120), (0.85, 13686), (0.97, 14512), (1.11, 15649), (1.26, 17153), (1.44, 19086), (1.65, 21509)]
+universal r_s profile at larger rs: [(0.5, 12486), (1.4, 19086), (4.2, 53804), (12.0, 80207), (34.7, 89019), (100.0, 105944)]
+a0 profile: [(500, 202525), (881, 161812), (1554, 129141), (2739, 113093), (4827, 118967), (8510, 143547), (15000, 187743)]
+mond_fixed top5 galaxies share of total chi2 0.787 ['UGC05253', 'UGC02916', 'UGC09133', 'UGC11914', 'UGC02953']
+yukawa top5 galaxies share of total chi2 0.749 ['UGC02953', 'NGC5055', 'UGC06787', 'UGC09133', 'NGC2903']
+burk top5 galaxies share of total chi2 0.787 ['UGC05253', 'UGC11914', 'UGC06787', 'UGC02953', 'UGC09133']
+orig top5 galaxies share of total chi2 0.654 ['UGC06787', 'UGC09133', 'UGC02953', 'UGC05253', 'ESO563-G021']
+median points/gal 24.0 max 115

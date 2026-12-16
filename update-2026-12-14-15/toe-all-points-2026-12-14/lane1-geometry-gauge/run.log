@@ -1,0 +1,363 @@
+{
+  "null_prior_code": {
+    "Mc_GeV": 472.2550239113421,
+    "b_over_a": 3.9670079302952157,
+    "c_over_b": 1.6906629591876186,
+    "c_over_a": 6.706873366553659,
+    "reproduced_472": true,
+    "dim_check": "V_K[GeV^-7]*M_Pl^2[GeV^2]=GeV^-5, ^(1/9) is not GeV; M_Pl^2/V_K=GeV^9, ^(1/9)=GeV",
+    "volume_factor_prior_code_to_10TeV_fixed_ratios": 1.6337086660962736e+21,
+    "scaling_prior_code": "M_c ~ W^(1/16) at fixed ratios (M_D=M_c imposed)",
+    "scaling_corrected": "M_c ~ W^(-1/2), M_D ~ W^(-1/2), M_D/M_c W-invariant at fixed couplings (radii ~ sqrt(W), V ~ W^(7/2))"
+  },
+  "A_corrected_unwarped": {
+    "W": 1.0,
+    "mode": "fitted",
+    "Mc_GeV": 3.102782257842613e+17,
+    "MD_GeV": 4.980298018672422e+17,
+    "MD_over_Mc": 1.6051071602218259,
+    "a_GeVinv": 3.2229138782536005e-18,
+    "b_GeVinv": 1.3851397165962702e-18,
+    "c_GeVinv": 9.78994448411502e-19,
+    "b_over_a": 0.4297786937288053,
+    "c_over_a": 0.3037606605057624,
+    "c_over_b": 0.7067838981739715,
+    "inv_radii_GeV": [
+      3.102782257842613e+17,
+      7.219488316004099e+17,
+      1.0214562519967108e+18
+    ],
+    "R_times_MD": [
+      1.6051071602218256,
+      0.6898408586148884,
+      0.48756841117151034
+    ],
+    "ainv_run_at_Mc": [
+      35.663185138064335,
+      47.59436920230803,
+      48.31334244720723
+    ],
+    "ainv_MZ_pred": [
+      58.99999999999999,
+      29.569999999999997,
+      8.470000000000496
+    ],
+    "ainv_MZ_err_pct": [
+      -1.2043097216272884e-14,
+      -1.2014588024350696e-14,
+      5.851281678780045e-12
+    ],
+    "frozen_bars": {
+      "Mc_gt_10TeV": true,
+      "MD_Mc_in_0p1_10": true,
+      "couplings_5pct": true
+    },
+    "lightest_nominal_KK_GeV": 3.102782257842613e+17,
+    "first_KK_scalar_schematic_GeV": {
+      "CP2_sqrt12_over_a": 1.0748353030813364e+18,
+      "S2_sqrt2_over_b": 1.0209898289887092e+18,
+      "S1_1_over_c": 1.0214562519967108e+18
+    },
+    "ricci_eigenvalues_GeV2": {
+      "CP2_6_over_a2": 5.7763546437497436e+35,
+      "S2_1_over_b2": 5.212101154491968e+35,
+      "S1": 0.0,
+      "Minkowski4": 0.0
+    },
+    "ricci_CP2_over_S2": 1.1082583534994295
+  },
+  "A_equal_radii": {
+    "W": 1.0,
+    "mode": "equal",
+    "Mc_GeV": 3.102782257842613e+17,
+    "MD_GeV": 3.6162437598525754e+17,
+    "MD_over_Mc": 1.1654842200776847,
+    "a_GeVinv": 3.2229138782536005e-18,
+    "b_GeVinv": 3.2229138782536005e-18,
+    "c_GeVinv": 3.2229138782536005e-18,
+    "b_over_a": 1.0,
+    "c_over_a": 1.0,
+    "c_over_b": 1.0,
+    "inv_radii_GeV": [
+      3.102782257842613e+17,
+      3.102782257842613e+17,
+      3.102782257842613e+17
+    ],
+    "R_times_MD": [
+      1.1654842200776845,
+      1.1654842200776845,
+      1.1654842200776845
+    ],
+    "ainv_run_at_Mc": [
+      35.663185138064335,
+      47.59436920230803,
+      48.31334244720723
+    ],
+    "ainv_MZ_pred": [
+      409.8435544395975,
+      239.6467905161332,
+      8.470000000000496
+    ],
+    "ainv_MZ_err_pct": [
+      594.6500922705043,
+      710.438926331191,
+      5.851281678780045e-12
+    ],
+    "frozen_bars": {
+      "Mc_gt_10TeV": true,
+      "MD_Mc_in_0p1_10": true,
+      "couplings_5pct": false
+    },
+    "lightest_nominal_KK_GeV": 3.102782257842613e+17,
+    "first_KK_scalar_schematic_GeV": {
+      "CP2_sqrt12_over_a": 1.0748353030813364e+18,
+      "S2_sqrt2_over_b": 4.387996750131638e+17,
+      "S1_1_over_c": 3.102782257842613e+17
+    },
+    "ricci_eigenvalues_GeV2": {
+      "CP2_6_over_a2": 5.7763546437497436e+35,
+      "S2_1_over_b2": 9.627257739582905e+34,
+      "S1": 0.0,
+      "Minkowski4": 0.0
+    },
+    "ricci_CP2_over_S2": 6.000000000000001
+  },
+  "A_prior_ratios": {
+    "W": 1.0,
+    "mode": "prior_ratios",
+    "Mc_GeV": 3.102782257842613e+17,
+    "MD_GeV": 2.154915955716707e+17,
+    "MD_over_Mc": 0.6945108540149496,
+    "a_GeVinv": 3.2229138782536005e-18,
+    "b_GeVinv": 1.2785324913690543e-17,
+    "c_GeVinv": 2.1615675252755237e-17,
+    "b_over_a": 3.9670079302952157,
+    "c_over_a": 6.706873366553659,
+    "c_over_b": 1.6906629591876186,
+    "inv_radii_GeV": [
+      3.102782257842613e+17,
+      7.821467242722934e+16,
+      4.62627231537694e+16
+    ],
+    "R_times_MD": [
+      0.6945108540149496,
+      2.755130065553408,
+      4.657996349575302
+    ],
+    "ainv_run_at_Mc": [
+      35.663185138064335,
+      47.59436920230803,
+      48.31334244720723
+    ],
+    "ainv_MZ_pred": [
+      17409.24108776006,
+      4036.9858164381917,
+      8.470000000000496
+    ],
+    "ainv_MZ_err_pct": [
+      29407.18828433908,
+      13552.302389036833,
+      5.851281678780045e-12
+    ],
+    "frozen_bars": {
+      "Mc_gt_10TeV": true,
+      "MD_Mc_in_0p1_10": true,
+      "couplings_5pct": false
+    },
+    "lightest_nominal_KK_GeV": 4.62627231537694e+16,
+    "first_KK_scalar_schematic_GeV": {
+      "CP2_sqrt12_over_a": 1.0748353030813364e+18,
+      "S2_sqrt2_over_b": 1.106122505231567e+17,
+      "S1_1_over_c": 4.62627231537694e+16
+    },
+    "ricci_eigenvalues_GeV2": {
+      "CP2_6_over_a2": 5.7763546437497436e+35,
+      "S2_1_over_b2": 6.117534982898789e+33,
+      "S1": 0.0,
+      "Minkowski4": 0.0
+    },
+    "ricci_CP2_over_S2": 94.4229115141508
+  },
+  "A_warp_formal": {
+    "log10W=-4": {
+      "Mc_GeV": 2.951630492039054e+19,
+      "MD_GeV": 4.869026325450683e+19,
+      "MD_over_Mc": 1.649605646297226,
+      "R_times_MD": [
+        1.6496056462972262,
+        0.6905026883674339,
+        0.45637794510342367
+      ]
+    },
+    "log10W=-2": {
+      "Mc_GeV": 3.0243976387258056e+18,
+      "MD_GeV": 4.922588460116073e+18,
+      "MD_over_Mc": 1.6276260757133727,
+      "R_times_MD": [
+        1.6276260757133727,
+        0.6900185960888331,
+        0.47177288312124666
+      ]
+    },
+    "log10W=0": {
+      "Mc_GeV": 3.102782257842613e+17,
+      "MD_GeV": 4.980298018672422e+17,
+      "MD_over_Mc": 1.6051071602218259,
+      "R_times_MD": [
+        1.6051071602218256,
+        0.6898408586148884,
+        0.48756841117151034
+      ]
+    },
+    "log10W=2": {
+      "Mc_GeV": 3.1875425450377096e+16,
+      "MD_GeV": 5.042549994093053e+16,
+      "MD_over_Mc": 1.581955353644824,
+      "R_times_MD": [
+        1.581955353644824,
+        0.6899967464812286,
+        0.503835515467224
+      ]
+    },
+    "log10W=4": {
+      "Mc_GeV": 3279587558592889.5,
+      "MD_GeV": 5109819981354790.0,
+      "MD_over_Mc": 1.5580678637368546,
+      "R_times_MD": [
+        1.5580678637368546,
+        0.6905210208947969,
+        0.5206545772554048
+      ]
+    }
+  },
+  "A_kappa1_sensitivity": {
+    "0.6": {
+      "Mc_GeV": 3.102782257842613e+17,
+      "MD_over_Mc": 1.5601957895784058,
+      "c_over_a": 0.3921533264572609
+    },
+    "1.0": {
+      "Mc_GeV": 3.102782257842613e+17,
+      "MD_over_Mc": 1.6051071602218259,
+      "c_over_a": 0.3037606605057624
+    },
+    "1.6666666666666667": {
+      "Mc_GeV": 3.102782257842613e+17,
+      "MD_over_Mc": 1.6513113373364232,
+      "c_over_a": 0.2352919958743566
+    }
+  },
+  "A_warp_isometry": "Nonconstant invariant A(y) impossible: SU(3), SO(3), U(1) act transitively on CP2, S2, S1. Constant A is absorbed in g4. Warped A dead as a gauge-preserving deformation; formal W scan above only prices scale.",
+  "B_flux": {
+    "index_formula": "((m+1)(m+2)/2)(n+1), O(m) on CP2 x O(n) on S2, canonical spin-c",
+    "abs_index_3_in_m_n_m4_4": [
+      [
+        -4,
+        -2,
+        -3
+      ],
+      [
+        -4,
+        0,
+        3
+      ],
+      [
+        -3,
+        -4,
+        -3
+      ],
+      [
+        -3,
+        2,
+        3
+      ],
+      [
+        0,
+        -4,
+        -3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        -2,
+        -3
+      ],
+      [
+        1,
+        0,
+        3
+      ]
+    ],
+    "reading": "m=1,n=0: index 3 is ONE SU(3) antifundamental (H0(CP2,O(1))=C^3*), not 3 generations; m=0,n=2: SU(3) singlet x SO(3) triplet. Single line bundle gives one irrep, multiplicity 1. xS1: odd internal dim, no 4D chiral index. Flux leaves tree gauge kinetics at fixed radii unchanged."
+  },
+  "C_interval": {
+    "kL=0.0": {
+      "W": 1.0,
+      "Mc_GeV": 3.102782257842613e+17,
+      "MD_GeV": 5.351129813859076e+17,
+      "MD_over_Mc": 1.7246230541423022,
+      "b_over_a": 0.4297786937288053,
+      "R_times_MD": [
+        1.7246230541423022,
+        0.7412062433838612,
+        1.7246230541423022
+      ],
+      "gauge": "SU(3)xSO(3) only; U(1) isometry lost -> joint FAIL"
+    },
+    "kL=1.0": {
+      "W": 0.43233235838169365,
+      "Mc_GeV": 4.696524942344274e+17,
+      "MD_GeV": 8.112927585446979e+17,
+      "MD_over_Mc": 1.7274320236863054,
+      "b_over_a": 0.42867698817259925,
+      "R_times_MD": [
+        1.7274320236863054,
+        0.7405103571867435,
+        1.7274320236863054
+      ],
+      "gauge": "SU(3)xSO(3) only; U(1) isometry lost -> joint FAIL"
+    },
+    "kL=5.0": {
+      "W": 0.09999546000702375,
+      "Mc_GeV": 9.685779041390445e+17,
+      "MD_GeV": 1.6778427233557338e+18,
+      "MD_over_Mc": 1.7322744161164247,
+      "b_over_a": 0.42679587568039257,
+      "R_times_MD": [
+        1.732274416116425,
+        0.7393275763451503,
+        1.732274416116425
+      ],
+      "gauge": "SU(3)xSO(3) only; U(1) isometry lost -> joint FAIL"
+    },
+    "kL=11.55": {
+      "W": 0.04329004328602366,
+      "Mc_GeV": 1.465278434852149e+18,
+      "MD_GeV": 2.542271072686035e+18,
+      "MD_over_Mc": 1.735008863992841,
+      "b_over_a": 0.425743685401918,
+      "R_times_MD": [
+        1.7350088639928407,
+        0.738669067961307,
+        1.7350088639928407
+      ],
+      "gauge": "SU(3)xSO(3) only; U(1) isometry lost -> joint FAIL"
+    }
+  },
+  "D_orbifold_brane": "T^6/Z3 / magnetized tori: no continuous isometry, so no gauge group from the monograph mechanism (S9.4). Brane stacks add an action, tensions and a gauge origin the monograph does not contain; free tensions can fit any couplings, so no numerical fit is reported. Departure, needs David's ruling.",
+  "register_summary": {
+    "total": 4860,
+    "gauge_survivors": 82,
+    "joint_survivors": 0,
+    "baseline_match": true
+  },
+  "runtime_s": 0.021327495574951172
+}
+
+register: 4860 tuples, gauge survivors 82, joint 0, baseline match True
+gauge survivors: [['A', 0, 0, 0, 'fitted', 'no chiral index'], ['B', -4, -4, 0, 'fitted', '6D index -9'], ['B', -4, -3, 0, 'fitted', '6D index -6'], ['B', -4, -2, 0, 'fitted', '6D index -3'], ['B', -4, -1, 0, 'fitted', '6D index 0'], ['B', -4, 0, 0, 'fitted', '6D index 3'], ['B', -4, 1, 0, 'fitted', '6D index 6'], ['B', -4, 2, 0, 'fitted', '6D index 9'], ['B', -4, 3, 0, 'fitted', '6D index 12'], ['B', -4, 4, 0, 'fitted', '6D index 15'], ['B', -3, -4, 0, 'fitted', '6D index -3'], ['B', -3, -3, 0, 'fitted', '6D index -2'], ['B', -3, -2, 0, 'fitted', '6D index -1'], ['B', -3, -1, 0, 'fitted', '6D index 0'], ['B', -3, 0, 0, 'fitted', '6D index 1'], ['B', -3, 1, 0, 'fitted', '6D index 2'], ['B', -3, 2, 0, 'fitted', '6D index 3'], ['B', -3, 3, 0, 'fitted', '6D index 4'], ['B', -3, 4, 0, 'fitted', '6D index 5'], ['B', -2, -4, 0, 'fitted', '6D index 0'], ['B', -2, -3, 0, 'fitted', '6D index 0'], ['B', -2, -2, 0, 'fitted', '6D index 0'], ['B', -2, -1, 0, 'fitted', '6D index 0'], ['B', -2, 0, 0, 'fitted', '6D index 0'], ['B', -2, 1, 0, 'fitted', '6D index 0'], ['B', -2, 2, 0, 'fitted', '6D index 0'], ['B', -2, 3, 0, 'fitted', '6D index 0'], ['B', -2, 4, 0, 'fitted', '6D index 0'], ['B', -1, -4, 0, 'fitted', '6D index 0'], ['B', -1, -3, 0, 'fitted', '6D index 0'], ['B', -1, -2, 0, 'fitted', '6D index 0'], ['B', -1, -1, 0, 'fitted', '6D index 0'], ['B', -1, 0, 0, 'fitted', '6D index 0'], ['B', -1, 1, 0, 'fitted', '6D index 0'], ['B', -1, 2, 0, 'fitted', '6D index 0'], ['B', -1, 3, 0, 'fitted', '6D index 0'], ['B', -1, 4, 0, 'fitted', '6D index 0'], ['B', 0, -4, 0, 'fitted', '6D index -3'], ['B', 0, -3, 0, 'fitted', '6D index -2'], ['B', 0, -2, 0, 'fitted', '6D index -1'], ['B', 0, -1, 0, 'fitted', '6D index 0'], ['B', 0, 0, 0, 'fitted', '6D index 1'], ['B', 0, 1, 0, 'fitted', '6D index 2'], ['B', 0, 2, 0, 'fitted', '6D index 3'], ['B', 0, 3, 0, 'fitted', '6D index 4'], ['B', 0, 4, 0, 'fitted', '6D index 5'], ['B', 1, -4, 0, 'fitted', '6D index -9'], ['B', 1, -3, 0, 'fitted', '6D index -6'], ['B', 1, -2, 0, 'fitted', '6D index -3'], ['B', 1, -1, 0, 'fitted', '6D index 0'], ['B', 1, 0, 0, 'fitted', '6D index 3'], ['B', 1, 1, 0, 'fitted', '6D index 6'], ['B', 1, 2, 0, 'fitted', '6D index 9'], ['B', 1, 3, 0, 'fitted', '6D index 12'], ['B', 1, 4, 0, 'fitted', '6D index 15'], ['B', 2, -4, 0, 'fitted', '6D index -18'], ['B', 2, -3, 0, 'fitted', '6D index -12'], ['B', 2, -2, 0, 'fitted', '6D index -6'], ['B', 2, -1, 0, 'fitted', '6D index 0'], ['B', 2, 0, 0, 'fitted', '6D index 6'], ['B', 2, 1, 0, 'fitted', '6D index 12'], ['B', 2, 2, 0, 'fitted', '6D index 18'], ['B', 2, 3, 0, 'fitted', '6D index 24'], ['B', 2, 4, 0, 'fitted', '6D index 30'], ['B', 3, -4, 0, 'fitted', '6D index -30'], ['B', 3, -3, 0, 'fitted', '6D index -20'], ['B', 3, -2, 0, 'fitted', '6D index -10'], ['B', 3, -1, 0, 'fitted', '6D index 0'], ['B', 3, 0, 0, 'fitted', '6D index 10'], ['B', 3, 1, 0, 'fitted', '6D index 20'], ['B', 3, 2, 0, 'fitted', '6D index 30'], ['B', 3, 3, 0, 'fitted', '6D index 40'], ['B', 3, 4, 0, 'fitted', '6D index 50'], ['B', 4, -4, 0, 'fitted', '6D index -45'], ['B', 4, -3, 0, 'fitted', '6D index -30'], ['B', 4, -2, 0, 'fitted', '6D index -15'], ['B', 4, -1, 0, 'fitted', '6D index 0'], ['B', 4, 0, 0, 'fitted', '6D index 15'], ['B', 4, 1, 0, 'fitted', '6D index 30'], ['B', 4, 2, 0, 'fitted', '6D index 45'], ['B', 4, 3, 0, 'fitted', '6D index 60'], ['B', 4, 4, 0, 'fitted', '6D index 75']]
+runtime 0.021 s

@@ -1,0 +1,121 @@
+{
+  "dimension": 8,
+  "basis_models": [
+    "null",
+    "yukawa",
+    "orig",
+    "sq",
+    "orig_universal_rs",
+    "mond_fixed",
+    "exp_universal_V",
+    "burk"
+  ],
+  "parameters_per_basis": {
+    "null": {
+      "k_per_galaxy": 1,
+      "global": 0,
+      "AIC": 352775.7608936946,
+      "median_chi2_dof": 58.415869062077405
+    },
+    "yukawa": {
+      "k_per_galaxy": 3,
+      "global": 0,
+      "AIC": 73010.43214704136,
+      "median_chi2_dof": 10.361079028537048
+    },
+    "orig": {
+      "k_per_galaxy": 3,
+      "global": 0,
+      "AIC": 7306.53030792239,
+      "median_chi2_dof": 2.1570447737656915
+    },
+    "sq": {
+      "k_per_galaxy": 3,
+      "global": 0,
+      "AIC": 6430.391954366511,
+      "median_chi2_dof": 1.4535633173769655
+    },
+    "orig_universal_rs": {
+      "k_per_galaxy": 2,
+      "global": 1,
+      "AIC": 12664.284679688722,
+      "median_chi2_dof": 3.168226205093677
+    },
+    "mond_fixed": {
+      "k_per_galaxy": 1,
+      "global": 0,
+      "AIC": 113466.76160691076,
+      "median_chi2_dof": 8.656506821030089
+    },
+    "exp_universal_V": {
+      "k_per_galaxy": 1,
+      "global": 1,
+      "AIC": 93064.48525711588,
+      "median_chi2_dof": 15.087842364791104
+    },
+    "burk": {
+      "k_per_galaxy": 3,
+      "global": 0,
+      "AIC": 49705.112530738865,
+      "median_chi2_dof": 2.8811700112173724
+    }
+  },
+  "delta_AIC": [
+    346345.36893932807,
+    66580.04019267485,
+    876.1383535558798,
+    0.0,
+    6233.892725322212,
+    107036.36965254425,
+    86634.09330274937,
+    43274.720576372354
+  ],
+  "akaike_weights": [
+    0.0,
+    0.0,
+    5.610141735008326e-191,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "state_amplitudes_real": [
+    0.0,
+    0.0,
+    7.4900879400767565e-96,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "probabilities": [
+    0.0,
+    0.0,
+    5.610141735008327e-191,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "uniform_baseline_probabilities": [
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997,
+    0.12499999999999997
+  ],
+  "integrity": {
+    "8": {
+      "X_unitary": true,
+      "Z_unitary": true,
+      "weyl_residual": 7.406111315403549e-16
+    }
+  },
+  "note": "Classical evidence-weight bookkeeping in a qudit register. No quantum advantage or quantum-physics claim; weights collapse if AIC gaps are large, which is itself the result."
+}

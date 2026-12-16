@@ -1,0 +1,420 @@
+{
+  "scalar_kk": {
+    "S1": {
+      "levels": [
+        {
+          "n": 0,
+          "m2": 0.0,
+          "deg": 1
+        },
+        {
+          "n": 1,
+          "m2": 1.0,
+          "deg": 2
+        },
+        {
+          "n": 2,
+          "m2": 4.0,
+          "deg": 2
+        },
+        {
+          "n": 3,
+          "m2": 9.0,
+          "deg": 2
+        },
+        {
+          "n": 4,
+          "m2": 16.0,
+          "deg": 2
+        },
+        {
+          "n": 5,
+          "m2": 25.0,
+          "deg": 2
+        },
+        {
+          "n": 6,
+          "m2": 36.0,
+          "deg": 2
+        },
+        {
+          "n": 7,
+          "m2": 49.0,
+          "deg": 2
+        }
+      ],
+      "min_m2": 0.0,
+      "all_nonneg": true,
+      "zero_mode_m2_equals_bulk_m2": true
+    },
+    "S2": {
+      "levels": [
+        {
+          "l": 0,
+          "m2": 0.0,
+          "deg": 1
+        },
+        {
+          "l": 1,
+          "m2": 2.0,
+          "deg": 3
+        },
+        {
+          "l": 2,
+          "m2": 6.0,
+          "deg": 5
+        },
+        {
+          "l": 3,
+          "m2": 12.0,
+          "deg": 7
+        },
+        {
+          "l": 4,
+          "m2": 20.0,
+          "deg": 9
+        },
+        {
+          "l": 5,
+          "m2": 30.0,
+          "deg": 11
+        },
+        {
+          "l": 6,
+          "m2": 42.0,
+          "deg": 13
+        },
+        {
+          "l": 7,
+          "m2": 56.0,
+          "deg": 15
+        }
+      ],
+      "min_m2": 0.0,
+      "all_nonneg": true,
+      "zero_mode_m2_equals_bulk_m2": true
+    },
+    "CP2": {
+      "levels": [
+        {
+          "k": 0,
+          "m2": 0.0,
+          "deg": 1
+        },
+        {
+          "k": 1,
+          "m2": 12.0,
+          "deg": 8
+        },
+        {
+          "k": 2,
+          "m2": 32.0,
+          "deg": 27
+        },
+        {
+          "k": 3,
+          "m2": 60.0,
+          "deg": 64
+        },
+        {
+          "k": 4,
+          "m2": 96.0,
+          "deg": 125
+        },
+        {
+          "k": 5,
+          "m2": 140.0,
+          "deg": 216
+        },
+        {
+          "k": 6,
+          "m2": 192.0,
+          "deg": 343
+        },
+        {
+          "k": 7,
+          "m2": 252.0,
+          "deg": 512
+        }
+      ],
+      "min_m2": 0.0,
+      "all_nonneg": true,
+      "zero_mode_m2_equals_bulk_m2": true
+    },
+    "T2": {
+      "levels": [
+        {
+          "m2": 0.0,
+          "deg": 1
+        },
+        {
+          "m2": 1.0,
+          "deg": 4
+        },
+        {
+          "m2": 2.0,
+          "deg": 4
+        },
+        {
+          "m2": 4.0,
+          "deg": 4
+        },
+        {
+          "m2": 5.0,
+          "deg": 8
+        },
+        {
+          "m2": 8.0,
+          "deg": 4
+        },
+        {
+          "m2": 9.0,
+          "deg": 4
+        },
+        {
+          "m2": 10.0,
+          "deg": 8
+        }
+      ],
+      "min_m2": 0.0,
+      "all_nonneg": true,
+      "zero_mode_m2_equals_bulk_m2": true
+    }
+  },
+  "moduli": {
+    "S1_no_potential": {
+      "moduli": 1,
+      "U": 0,
+      "hessian_eigenvalues": [
+        0.0
+      ],
+      "stabilized": false
+    },
+    "T2_no_potential": {
+      "moduli": 3,
+      "note": "2 radii + angle; R_K=0",
+      "hessian_eigenvalues": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stabilized": false
+    },
+    "positive_curvature_EH_only": {
+      "U": "-R_K*exp(sigma*(-d - 2))",
+      "dU_dsigma": "-R_K*(-d - 2)*exp(sigma*(-d - 2))",
+      "stationary_point": null,
+      "behaviour": "monotonic; U->-inf as sigma->-inf (collapse), U->0- as sigma->+inf",
+      "Upp": "-R_K*(d + 2)**2*exp(-sigma*(d + 2))",
+      "stabilized": false
+    },
+    "EH_plus_Lambda_positive": {
+      "extremum_exp_minus_2sigma": "d*c/((d+2)*R_K)",
+      "Upp_at_extremum_over_exp_minus_dsigma": "-2*c*d",
+      "verdict": "U''=-2*d*c*exp(-d sigma) < 0 always: the only extremum is a maximum. Route dead for any d,R_K>0,c>0.",
+      "stabilized": false
+    },
+    "CP2_flux_Lambda_toy": {
+      "assumptions": "d=4, FS CP2 R_K=24 (unit ref), internal 2-form flux prop. to Kahler form + Lambda_D; c=2Lambda_D and flux coeff f SOLVED from U(0)=0,U'(0)=0 (2 tunings); flux integer/normalization, backreaction on shape, and GB term NOT checked; flux stabilization named in monograph S9.7 and T_AB said to include flux, but whole-file grep found no explicit form-field action/coefficient; this 2-form is this lane's explicit choice",
+      "c": 12.0,
+      "f": 12.0,
+      "U_at_0": 0.0,
+      "Upp_at_0": 96.0,
+      "kinetic_K_d(d+2)/2": 12,
+      "canonical_m2": 8.0,
+      "canonical_m": 2.8284271247461903,
+      "other_extremum": {
+        "sigma": 0.34657359027997264,
+        "U": 0.7499999999999991,
+        "Upp": -12.000000000000028,
+        "type": "maximum; barrier to decompactification U->0+"
+      },
+      "sensitivity_10pct": [
+        {
+          "dc": 0,
+          "df": 0,
+          "sigma_local_min": -0.0,
+          "U_local_min": 0.0,
+          "Upp": 96.0,
+          "note": "U<=0"
+        },
+        {
+          "dc": 0.1,
+          "df": 0,
+          "sigma_local_min": 0.0744,
+          "U_local_min": 1.061459,
+          "Upp": 27.4796,
+          "note": "U>0 = metastable dS, global infimum 0 at decompactification"
+        },
+        {
+          "dc": -0.1,
+          "df": 0,
+          "sigma_local_min": -0.041,
+          "U_local_min": -1.310608,
+          "Upp": 164.6983,
+          "note": "U<=0"
+        },
+        {
+          "dc": 0,
+          "df": 0.1,
+          "sigma_local_min": 0.122,
+          "U_local_min": 0.79749,
+          "Upp": 20.6459,
+          "note": "U>0 = metastable dS, global infimum 0 at decompactification"
+        },
+        {
+          "dc": 0,
+          "df": -0.1,
+          "sigma_local_min": -0.0937,
+          "U_local_min": -1.797816,
+          "Upp": 225.9236,
+          "note": "U<=0"
+        },
+        {
+          "dc": 0.1,
+          "df": 0.1,
+          "local_min": null
+        }
+      ],
+      "stabilized_in_toy": true
+    },
+    "RS_GoldbergerWise_ledger_only": {
+      "k_rc": 11.55,
+      "Vpp": ">0 (ledger)",
+      "Lambda_pi_GeV": 425,
+      "m1_TeV": 1.63,
+      "status": "mechanism valid, hierarchy branch LHC-excluded (Gate 5); not rerun, no runner held; not monograph K"
+    }
+  },
+  "gauss_bonnet": {
+    "condition": "1+2(D-3)(D-4) alpha_GB K > 0,  K=R/(D(D-1))",
+    "flat_background": "K=0 -> coefficient 1: GB contributes nothing at linear order around flat space, no ghost",
+    "thresholds_alphaK": {
+      "5": -0.25,
+      "6": -0.08333333333333333,
+      "7": -0.041666666666666664,
+      "8": -0.025,
+      "9": -0.016666666666666666,
+      "10": -0.011904761904761904,
+      "11": -0.008928571428571428
+    },
+    "D4": "GB topological, no dynamics",
+    "applies_to_monograph": false,
+    "why": "M4 x K is not maximally symmetric; S7.6 writes R+alpha_GB(GB) (relative normalization as used here; that copy drops the minus before 4R_AB R^AB), whole-file grep found alpha_GB only symbolic / ->0 limit, no numeric value or sign"
+  },
+  "quadratic_scalar": {
+    "action": "-1/2 int[(grad Phi)^2+m^2 Phi^2] (S2.6)",
+    "kinetic_sign": "correct (Z_Phi=1>0) as written, minimal coupling, no GB mixing computed",
+    "tachyon": "iff m^2<0; m^2>=0 is an input, not derived",
+    "zero_mode": "m_0 = m exactly (Laplacian zero mode), so r_s=1/m_0 is the input bulk mass, not geometry; m=0 gives r_s infinite. Caveat: S9.8 writes (-lap+V(y))f0=m0^2 f0 with V(y) unspecified; a specified V could shift m0, none is given"
+  },
+  "qudit": {
+    "kind": "classical encoding/integrity only; diagonal phases change no probabilities; no advantage, baseline = direct eigenvalues",
+    "registers": {
+      "S1": {
+        "dimension": 8,
+        "eigenvalues": [
+          0.0,
+          1.0,
+          4.0,
+          9.0,
+          16.0,
+          25.0,
+          36.0,
+          49.0
+        ],
+        "unitary": true,
+        "weyl_residual": 7.406111315403549e-16,
+        "probabilities_after": [
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "baseline_match": true
+      },
+      "S2": {
+        "dimension": 8,
+        "eigenvalues": [
+          0.0,
+          2.0,
+          6.0,
+          12.0,
+          20.0,
+          30.0,
+          42.0,
+          56.0
+        ],
+        "unitary": true,
+        "weyl_residual": 7.406111315403549e-16,
+        "probabilities_after": [
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "baseline_match": true
+      },
+      "CP2": {
+        "dimension": 8,
+        "eigenvalues": [
+          0.0,
+          12.0,
+          32.0,
+          60.0,
+          96.0,
+          140.0,
+          192.0,
+          252.0
+        ],
+        "unitary": true,
+        "weyl_residual": 7.406111315403549e-16,
+        "probabilities_after": [
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "baseline_match": true
+      },
+      "T2": {
+        "dimension": 8,
+        "eigenvalues": [
+          0.0,
+          1.0,
+          2.0,
+          4.0,
+          5.0,
+          8.0,
+          9.0,
+          10.0
+        ],
+        "unitary": true,
+        "weyl_residual": 7.406111315403549e-16,
+        "probabilities_after": [
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "baseline_match": true
+      }
+    }
+  }
+}
